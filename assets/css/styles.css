@@ -169,7 +169,7 @@ table.data-table td {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 8px;
   min-height: 60px;
   padding-top: 6px;
   padding-bottom: 6px;
@@ -206,17 +206,24 @@ table.data-table td {
   align-items: center;
   gap: 2px;
   min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.nav-links::-webkit-scrollbar {
+  display: none;
 }
 
 .nav-links a {
   display: inline-flex;
   align-items: center;
-  padding: 6px 9px;
+  padding: 6px 7px;
   border-radius: var(--radius-sm);
-  font-size: 0.84rem;
+  font-size: 0.81rem;
   font-weight: 600;
   color: var(--text-muted);
   white-space: nowrap;
+  flex-shrink: 0;
   text-decoration: none;
   transition: background-color 0.15s ease, color 0.15s ease;
 }
@@ -584,15 +591,9 @@ main {
 /* Presets */
 .preset-row {
   display: flex;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   gap: 5px;
   margin-bottom: 14px;
-  overflow-x: auto;
-  scrollbar-width: none;
-}
-
-.preset-row::-webkit-scrollbar {
-  display: none;
 }
 
 @media (max-width: 560px) {
