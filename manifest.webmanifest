@@ -1,0 +1,29 @@
+{
+  "name": "SalaryAfterTaxCalculator | 2026 Paycheck & Take-Home Pay Estimator",
+  "short_name": "SalaryTaxCalc",
+  "description": "Free client-side 2026 salary after tax calculator for US, UK, Canada, and Australia plus hourly-to-salary, bonus tax, and overtime paycheck tools.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f9fc",
+  "theme_color": "#4338ca",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

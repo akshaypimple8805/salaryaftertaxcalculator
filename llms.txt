@@ -1,0 +1,13 @@
+# SalaryAfterTaxCalculator
+> Free 100% browser-based 2026-2027 salary after tax and paycheck calculator covering US IRS (50 states + DC, NYC/Philadelphia local tax, FICA $184,500 cap, 401k, HSA), UK HMRC 2026/27 (PAYE + Class 1 NIC + Student Loans), Canada CRA 2026 (CPP/CPP2/EI + 13 provinces), and Australia ATO 2026-27 with zero server logging.
+
+## Core Paycheck Calculators
+- [Salary After Tax & Paycheck Calculator](https://salaryaftertaxcalculator.maharashtraboardsolutions.net/): Computes gross-to-net and net-to-gross salary across annual, monthly, semi-monthly, bi-weekly, weekly, and hourly paychecks with 401(k), HSA, Section 125 health premiums, and Roth 401(k).
+- [Hourly to Salary Calculator](https://salaryaftertaxcalculator.maharashtraboardsolutions.net/hourly-to-salary-calculator/): Converts hourly wages, weekly shift hours, and paid weeks per year into annual gross and net take-home pay across 50 US states.
+- [Bonus Tax Calculator](https://salaryaftertaxcalculator.maharashtraboardsolutions.net/bonus-tax-calculator/): Compares IRS 22% flat supplemental withholding against the aggregate paycheck method, state supplemental rates, FICA caps, and true tax refund delta.
+- [Overtime Paycheck Calculator](https://salaryaftertaxcalculator.maharashtraboardsolutions.net/overtime-paycheck-calculator/): Models regular plus 1.5x time-and-a-half and 2.0x double-time paychecks with 2026 OBBB overtime half-time deduction checks.
+
+## Architecture & Policies
+- Static HTML5, CSS3, and Vanilla JavaScript executing strictly in browser RAM.
+- Contact: marathijosh143@gmail.com
+- Legal pages: /about/, /contact/, /privacy-policy/, /disclaimer/, /terms/
