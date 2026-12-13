@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18.200 Tax-Free + LITO (fino a $700)",
   "t8_r4_3": "2,0% Medicare Levy (sopra A$27.222)",
   "t8_r4_4": "A$95.000: A$74.080 netto (22,0% di imposta)",
-  "s8_p2": "Il nostro motore cattura anche la trappola del tapering dell'allowance personale del 60% nel Regno Unito tra 100.000 e 125.140 sterline, l'aliquota federale del 14% del 2026 in Canada più CPP2 (da 74.600 a 85.000 dollari) e l'abbattimento del 16,5% del Québec, nonché le aliquote Stage 3 in Australia più LITO e l'aliquota Medicare del 2%."
+  "s8_p2": "Il nostro motore cattura anche la trappola del tapering dell'allowance personale del 60% nel Regno Unito tra 100.000 e 125.140 sterline, l'aliquota federale del 14% del 2026 in Canada più CPP2 (da 74.600 a 85.000 dollari) e l'abbattimento del 16,5% del Québec, nonché le aliquote Stage 3 in Australia più LITO e l'aliquota Medicare del 2%.",
+  "mob_see_result": "Vedi risultato",
+  "mob_take_home": "Netto:",
+  "mob_eff_tax": "Aliq. effettiva:",
+  "lbl_annual_net": "Reddito netto annuo:",
+  "lbl_fed": "Federale:",
+  "lbl_state_local": "Stato/Locale:",
+  "lbl_income_tax": "Imposta sul reddito:",
+  "lbl_effective": "effettiva",
+  "lbl_req_gross": "Lordi richiesti:",
+  "lbl_prov": "Prov:"
 }

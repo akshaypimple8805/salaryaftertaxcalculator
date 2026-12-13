@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18 200 Daňově nezdanitelná částka + LITO (až $700)",
   "t8_r4_3": "2,0% Zdravotní pojištění (snížení nad A$27 222)",
   "t8_r4_4": "A$95 000: A$74 080 čisté (22,0% daň)",
-  "s8_p2": "Naše engine také zachytává britský past 60% snížení osobního allowance mezi 100 000 a 125 140 GBP, kanadský 14% federální bracket pro rok 2026 plus CPP2 (od 74,6 tis. do 85 tis. CAD) a quebecský 16,5% slevový bonus, a také australské Stage 3 sazby + LITO + 2% medicírový poplatek."
+  "s8_p2": "Naše engine také zachytává britský past 60% snížení osobního allowance mezi 100 000 a 125 140 GBP, kanadský 14% federální bracket pro rok 2026 plus CPP2 (od 74,6 tis. do 85 tis. CAD) a quebecský 16,5% slevový bonus, a také australské Stage 3 sazby + LITO + 2% medicírový poplatek.",
+  "mob_see_result": "Zobrazit výsledek",
+  "mob_take_home": "Čistý příjem:",
+  "mob_eff_tax": "Efektivní daň:",
+  "lbl_annual_net": "Roční čistý:",
+  "lbl_fed": "Federální:",
+  "lbl_state_local": "Státní/Místní:",
+  "lbl_income_tax": "Daň z příjmu:",
+  "lbl_prov": "Provincie:",
+  "lbl_effective": "efektivní",
+  "lbl_req_gross": "Požadovaný hrubý:"
 }

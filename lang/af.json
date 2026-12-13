@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 Gratisbelasting + LITO (tot $700)",
   "t8_r4_3": "2.0% Medicare Heffing (skading bo A$27,222)",
   "t8_r4_4": "A$95,000: A$74,080 netto (22.0% belasting)",
-  "s8_p2": "Ons motor ook die VK 60% persoonlike-toelaatiging trap vang tussen £100,000 en £125,140, Kanada se 14% 2026 fed breek plus CPP2 ($74.6k tot $85k) en Quebec 16.5% aftrek, en Australië se Stage 3 tariewe + LITO + 2% Medicare Heffing."
+  "s8_p2": "Ons motor ook die VK 60% persoonlike-toelaatiging trap vang tussen £100,000 en £125,140, Kanada se 14% 2026 fed breek plus CPP2 ($74.6k tot $85k) en Quebec 16.5% aftrek, en Australië se Stage 3 tariewe + LITO + 2% Medicare Heffing.",
+  "mob_see_result": "Sien Resultaat",
+  "mob_take_home": "Neem-huis:",
+  "mob_eff_tax": "Eff. Belasting:",
+  "lbl_annual_net": "Jaarlikse Netto:",
+  "lbl_fed": "Federale:",
+  "lbl_state_local": "Staat/Plaaslik:",
+  "lbl_income_tax": "Inkomstebelasting:",
+  "lbl_prov": "Provinsie:",
+  "lbl_effective": "effektief",
+  "lbl_req_gross": "Vereiste Bruto:"
 }

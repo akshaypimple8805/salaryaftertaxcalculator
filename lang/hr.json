@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18.200 porezno slobodno + LITO (do $700)",
   "t8_r4_3": "2,0% Medicare leva (povećanje iznad A$27.222)",
   "t8_r4_4": "A$95.000: A$74.080 neto (22,0% porez)",
-  "s8_p2": "Naš engine također prerade UK 60% personal-allowance trap između £100.000 i £125.140, kanadski 14% 2026 godišnji pojasaj plus CPP2 ($74.6k do $85k) i Quebec 16.5% smanjenje, te Australian Stage 3 rates + LITO + 2% Medicare Levy."
+  "s8_p2": "Naš engine također prerade UK 60% personal-allowance trap između £100.000 i £125.140, kanadski 14% 2026 godišnji pojasaj plus CPP2 ($74.6k do $85k) i Quebec 16.5% smanjenje, te Australian Stage 3 rates + LITO + 2% Medicare Levy.",
+  "mob_see_result": "Vidi Rezultat",
+  "mob_take_home": "Na Ruke:",
+  "mob_eff_tax": "Ef. Porez:",
+  "lbl_annual_net": "Godišnji Neto:",
+  "lbl_fed": "Federalni:",
+  "lbl_state_local": "Državni/Lokalni:",
+  "lbl_income_tax": "Porez na Dohodak:",
+  "lbl_prov": "Pokr:",
+  "lbl_effective": "efektivni",
+  "lbl_req_gross": "Pot. Bruto:"
 }

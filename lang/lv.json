@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 Bruto nodokliemazākā summa + LITO (līdz $700)",
   "t8_r4_3": "2.0% Medicare prasme (augstākā līmeņa aizsākšana augstāk par A$27,222)",
   "t8_r4_4": "A$95,000: A$74,080 net (22.0% nodoklis)",
-  "s8_p2": "Mūsu varikājs arī ietver Lielbritānijas 60% personālās atļaujas trapu starp £100,000 un £125,140, Kanādas 14% 2026. gada fed. slāpju un CPP2 ($74.6k līdz $85k) un Kvebeca 16.5% samazinājumu, un Austrālijas 3. posma likmes + LITO + 2% Medicare nodrošinātāju."
+  "s8_p2": "Mūsu varikājs arī ietver Lielbritānijas 60% personālās atļaujas trapu starp £100,000 un £125,140, Kanādas 14% 2026. gada fed. slāpju un CPP2 ($74.6k līdz $85k) un Kvebeca 16.5% samazinājumu, un Austrālijas 3. posma likmes + LITO + 2% Medicare nodrošinātāju.",
+  "mob_see_result": "Skatīt rezultātu",
+  "mob_take_home": "Izmaksas naudā:",
+  "mob_eff_tax": "Efekt. nodoklis:",
+  "lbl_annual_net": "Gada neto:",
+  "lbl_fed": "Federālais:",
+  "lbl_state_local": "Valsts/Reģionālais:",
+  "lbl_income_tax": "Ienākuma nodoklis:",
+  "lbl_prov": "Pilseta:",
+  "lbl_effective": "efektīvs",
+  "lbl_req_gross": "Nepieciešamais bruto:"
 }

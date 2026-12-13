@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 tacas iniónmhar + LITO (go $700)",
   "t8_r4_3": "2.0% Leasa Leighis (shade-in thar A$27,222)",
   "t8_r4_4": "A$95,000: A$74,080 nóta (22.0% tacas)",
-  "s8_p2": "Déanann ár n-engin cuidiú le trapáil 60% comhairle teanga bhreise Úc idir £100,000 agus £125,140, bráid fed 14% 2026 Canada chun CPP2 ($74.6k go $85k) agus abatement Québec 16.5%, agus rátaí Stage 3 Australia chun LITO + 2% Levat Medicare."
+  "s8_p2": "Déanann ár n-engin cuidiú le trapáil 60% comhairle teanga bhreise Úc idir £100,000 agus £125,140, bráid fed 14% 2026 Canada chun CPP2 ($74.6k go $85k) agus abatement Québec 16.5%, agus rátaí Stage 3 Australia chun LITO + 2% Levat Medicare.",
+  "mob_see_result": "Feic an Toradh",
+  "mob_take_home": "Glantóg:",
+  "mob_eff_tax": "Cáin Eff.:",
+  "lbl_annual_net": "Bliain Net:",
+  "lbl_fed": "Féd:",
+  "lbl_state_local": "Stáit/Aitiúil:",
+  "lbl_income_tax": "Cáin Ioncaim:",
+  "lbl_prov": "Cúig:",
+  "lbl_effective": "éifeachtach",
+  "lbl_req_gross": "Gross Riachtanach:"
 }

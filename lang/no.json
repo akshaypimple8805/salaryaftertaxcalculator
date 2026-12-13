@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18.200 skattefri grense + LITO (opptil 700 kr)",
   "t8_r4_3": "2,0% medisinsk avgift (skredderskygging over A$27.222)",
   "t8_r4_4": "A$95.000: A$74.080 nett (22,0% avggitt skatt)",
-  "s8_p2": "Motoren vår fanger også opp Storbritanni 60 % personfradragstrapen mellom 100 000 og 125 140 pund, Canadas 14 % føderale skattetrykk for 2026 plus CPP2 (74 600 til 85 000 dollar) og Quebecs 16,5 % nedslag, samt Australias Stage 3-satser + LITO + 2 % Medicare-avgift."
+  "s8_p2": "Motoren vår fanger også opp Storbritanni 60 % personfradragstrapen mellom 100 000 og 125 140 pund, Canadas 14 % føderale skattetrykk for 2026 plus CPP2 (74 600 til 85 000 dollar) og Quebecs 16,5 % nedslag, samt Australias Stage 3-satser + LITO + 2 % Medicare-avgift.",
+  "mob_see_result": "Se resultat",
+  "mob_take_home": "Lønn etter skatt:",
+  "mob_eff_tax": "Eff. skatt:",
+  "lbl_annual_net": "Årlig netto:",
+  "lbl_fed": "Føderalt:",
+  "lbl_state_local": "Stat/Lokal:",
+  "lbl_income_tax": "Inntektsskatt:",
+  "lbl_effective": "effektiv",
+  "lbl_req_gross": "Krevd brutto:",
+  "lbl_prov": "Prøve:"
 }

@@ -232,5 +232,15 @@
   "t8_r4_4": "A$95,000: A$74,080 net (22.0% tax)",
   "s8_p2": "Ọna wa yoo gba UK 60% personal-allowance taper trap níbí £100,000 ati £125,140, Canada 14% 2026 fed bracket plus CPP2 ($74.6k to $85k) ati Quebec 16.5% abatement, ati Australia Stage 3 rates + LITO + 2% Medicare Levy.",
   "t8_r2_3": "Àkọ́lé 1 NIC: 8% (£12,570 sí £50,270) + 2% lórí + Ìṣowo Kọ́lé",
-  "g_intro": "Ìmọ̀ bí àkóṣọ́rọ̀ gbígbà yóò ṣe ṣe àkóṣọ́rọ̀ neti jẹ́ pẹ́lú dábọ̀bọ̀ àwọn ojú-owó ìṣẹ́-òwú tí a gbọdọ̀ fi hàn, láti àwọn ojú-owó orí-òwó fẹ́dẹ́rálì, ìpínlẹ̀, àti ìlú tí wọ́n dára síi, ṣíṣe síi pẹ́lú àwọn àbójú-owó ìlérà tí a fi hàn níparí. Gbogbo àkósọrọ̀ àti àpẹrẹ tí a ṣe ní ètọ̀ yìí wà pẹ́lú àwọn àpẹrẹ 2026 síi 2027 tí a dá lórí àwọn ìtọ́kasí tí a gba."
+  "g_intro": "Ìmọ̀ bí àkóṣọ́rọ̀ gbígbà yóò ṣe ṣe àkóṣọ́rọ̀ neti jẹ́ pẹ́lú dábọ̀bọ̀ àwọn ojú-owó ìṣẹ́-òwú tí a gbọdọ̀ fi hàn, láti àwọn ojú-owó orí-òwó fẹ́dẹ́rálì, ìpínlẹ̀, àti ìlú tí wọ́n dára síi, ṣíṣe síi pẹ́lú àwọn àbójú-owó ìlérà tí a fi hàn níparí. Gbogbo àkósọrọ̀ àti àpẹrẹ tí a ṣe ní ètọ̀ yìí wà pẹ́lú àwọn àpẹrẹ 2026 síi 2027 tí a dá lórí àwọn ìtọ́kasí tí a gba.",
+  "mob_see_result": "Jọwọ́ wọ̀lẹ̀",
+  "mob_take_home": "Ọwọ́ Ìsìnmi:",
+  "mob_eff_tax": "Ìsẹ́ Owo:",
+  "lbl_annual_net": "Ìpínlẹ̀ Ọdun:",
+  "lbl_fed": "Fẹ́dẹ́ral:",
+  "lbl_state_local": "Ìpínlẹ̀/Iléra:",
+  "lbl_income_tax": "Owo Ọwọ́:",
+  "lbl_prov": "Ìpínlẹ̀:",
+  "lbl_effective": "tó ṣeé ṣe",
+  "lbl_req_gross": "Gbígbà Tó Wá:"
 }

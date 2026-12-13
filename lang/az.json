@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 vergi-süz + LITO (maks. $700)",
   "t8_r4_3": "2,0% Medicare Levy (A$27,222-dən yuxarıda artırılır)",
   "t8_r4_4": "A$95,000: A$74,080 nət (22,0% vergi)",
-  "s8_p2": "Məzənnə bize UK 60% şəxslik-daxil olunan gəlir tənzimlənmə tərfini (£100,000 və £125,140 arasında), Kanada 2026 fed bütövsəklik 14% + CPP2 ($74.6k ilə $85k arasında) və Quebec 16.5% abatement, həm də Avustraliya Stage 3 rates + LITO + 2% Medicare Levy dəyərləri də saxlaya bilərik."
+  "s8_p2": "Məzənnə bize UK 60% şəxslik-daxil olunan gəlir tənzimlənmə tərfini (£100,000 və £125,140 arasında), Kanada 2026 fed bütövsəklik 14% + CPP2 ($74.6k ilə $85k arasında) və Quebec 16.5% abatement, həm də Avustraliya Stage 3 rates + LITO + 2% Medicare Levy dəyərləri də saxlaya bilərik.",
+  "mob_see_result": "Nəticəyə bax",
+  "mob_take_home": "Əvvəlcə:",
+  "mob_eff_tax": "Əsas vergilər:",
+  "lbl_annual_net": "İllik net:",
+  "lbl_state_local": "Dövlət/yerli:",
+  "lbl_income_tax": "Gəlir vergisi:",
+  "lbl_prov": "İl:",
+  "lbl_effective": "eft",
+  "lbl_req_gross": "Tələb olunan brüt:",
+  "lbl_fed": "Federal"
 }

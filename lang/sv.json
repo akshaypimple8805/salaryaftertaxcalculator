@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18 200 skattefritt + LITO (upp till 700 dollar)",
   "t8_r4_3": "2,0 % Medicare-avgift (fasas in ovanför A$27 222)",
   "t8_r4_4": "A$95 000: A$74 080 netto (22,0 % skatt)",
-  "s8_p2": "Vår motor fångar också upp det brittiska 60% personskapningsavdragsfällan mellan £100 000 och £125 140, Kanadas 14% 2026 statskurs plus CPP2 (74,6 kr till 85 kr) och Quebec 16,5% avdrag, samt Australiens Stage 3-rater + LITO + 2% sjukförsäkringsavgift."
+  "s8_p2": "Vår motor fångar också upp det brittiska 60% personskapningsavdragsfällan mellan £100 000 och £125 140, Kanadas 14% 2026 statskurs plus CPP2 (74,6 kr till 85 kr) och Quebec 16,5% avdrag, samt Australiens Stage 3-rater + LITO + 2% sjukförsäkringsavgift.",
+  "mob_see_result": "Se resultat",
+  "mob_take_home": "Netto:",
+  "mob_eff_tax": "Eff. skatt:",
+  "lbl_annual_net": "Årsnetto:",
+  "lbl_state_local": "Stat/Lokal:",
+  "lbl_income_tax": "Inkomstskatt:",
+  "lbl_effective": "effektiv",
+  "lbl_req_gross": "Krävd bruttolön:",
+  "lbl_fed": "Statlig:",
+  "lbl_prov": "Prov:"
 }

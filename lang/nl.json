@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18.200 belastingvrij + LITO (tot $700)",
   "t8_r4_3": "2,0% Medicare-heffing (afbouw boven A$27.222)",
   "t8_r4_4": "A$95.000: A$74.080 netto (22,0% belasting)",
-  "s8_p2": "Onze engine captureert ook het Britse 60% persoonlijke-allowance afschroefval tussen £100.000 en £125.140, de 14% federaal belastingtrap van Canada in 2026 plus CPP2 ($74.6k tot $85k) en de Quebec 16,5% aftrek, en de Australian Stage 3 tarief + LITO + 2% Ziektekostenverzekeringheffing."
+  "s8_p2": "Onze engine captureert ook het Britse 60% persoonlijke-allowance afschroefval tussen £100.000 en £125.140, de 14% federaal belastingtrap van Canada in 2026 plus CPP2 ($74.6k tot $85k) en de Quebec 16,5% aftrek, en de Australian Stage 3 tarief + LITO + 2% Ziektekostenverzekeringheffing.",
+  "mob_see_result": "Bekijk resultaat",
+  "mob_take_home": "Netto:",
+  "mob_eff_tax": "Eff. belasting:",
+  "lbl_annual_net": "Jaarlijks netto:",
+  "lbl_fed": "Federaal:",
+  "lbl_state_local": "Staat/Lokaal:",
+  "lbl_income_tax": "Inkomstenbelasting:",
+  "lbl_effective": "effectief",
+  "lbl_req_gross": "Vereist bruto:",
+  "lbl_prov": "Prov."
 }

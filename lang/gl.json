@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18.200 sen impuestos + LITO (ata $700)",
   "t8_r4_3": "2,0 % de taxa de Medicare (shade-in por riba de A$27.222)",
   "t8_r4_4": "A$95.000: A$74.080 neto (22,0 % de impuestos)",
-  "s8_p2": "O noso motor tamén capta a trampa do taper da deducción persoal do Reino Unido do 60 % entre 100.000 £ e 125.140 £, o tramo federal canadiense do 14 % en 2026 máis CPP2 (de 74.600 $ a 85.000 $) e a abatemento de Quebec do 16,5 %, así como as taxas da Etapa 3 de Australia, LITO e o 2 % do Medicare Levy."
+  "s8_p2": "O noso motor tamén capta a trampa do taper da deducción persoal do Reino Unido do 60 % entre 100.000 £ e 125.140 £, o tramo federal canadiense do 14 % en 2026 máis CPP2 (de 74.600 $ a 85.000 $) e a abatemento de Quebec do 16,5 %, así como as taxas da Etapa 3 de Australia, LITO e o 2 % do Medicare Levy.",
+  "mob_see_result": "Ver resultado",
+  "mob_take_home": "Líquido:",
+  "mob_eff_tax": "Imp. efetivo:",
+  "lbl_annual_net": "Anual neto:",
+  "lbl_state_local": "Estado/Local:",
+  "lbl_income_tax": "Imposto sobre a renda:",
+  "lbl_effective": "efectivo",
+  "lbl_req_gross": "Bruto necesario:",
+  "lbl_prov": "Provincial:",
+  "lbl_fed": "Federal"
 }

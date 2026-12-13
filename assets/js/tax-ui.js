@@ -10,6 +10,14 @@
 
   var THEME_KEY = 'satc_theme';
   var PROFILE_KEY = 'satc_profile_v1';
+  var I18N = {};
+  try {
+    var i18nNode = document.getElementById('i18n-data');
+    if (i18nNode) I18N = JSON.parse(i18nNode.textContent || '{}');
+  } catch (e) {}
+  function tx(k, fb) {
+    return (I18N && I18N[k]) ? I18N[k] : fb;
+  }
   var CURRENCY_PREFIX = {
     us: '$',
     uk: '£',
@@ -566,20 +574,20 @@
         rows.push(['Target Net Annual Pay', fmtMoneyExact(res.targetNetAnnual != null ? res.targetNetAnnual : res.netAnnual, c)]);
         rows.push(['Required Gross Annual Salary', fmtMoneyExact(res.grossAnnual, c)]);
       } else {
-        rows.push(['Gross Annual Salary', fmtMoneyExact(res.grossAnnual, c)]);
+        rows.push([tx('ws_r1', 'Gross Annual Salary'), fmtMoneyExact(res.grossAnnual, c)]);
       }
 
       if (c === 'us') {
         if (res.k401 > 0) rows.push(['Pre-Tax 401(k) Contribution' + (res.k401Capped ? ' (Capped at $24,500)' : ''), '-' + fmtMoneyExact(res.k401, c)]);
         if (res.hsa > 0) rows.push(['Pre-Tax HSA (Sec. 125)' + (res.hsaCapped ? ' (IRS Capped)' : ''), '-' + fmtMoneyExact(res.hsa, c)]);
         if (res.health > 0) rows.push(['Health / Dental / Vision (Sec. 125)', '-' + fmtMoneyExact(res.health, c)]);
-        rows.push(['Adjusted Gross Income (AGI)', fmtMoneyExact(res.agi, c)]);
-        rows.push(['2026 Standard Deduction (' + res.filingStatus.toUpperCase() + ')', '-' + fmtMoneyExact(res.stdDeduction, c)]);
-        rows.push(['Federal Taxable Income', fmtMoneyExact(res.fedTaxable, c)]);
-        rows.push(['Federal Income Tax (10% - 37%)', '-' + fmtMoneyExact(res.fedTax, c)]);
-        rows.push(['Social Security (6.2% up to $184,500)', '-' + fmtMoneyExact(res.ssTax, c)]);
-        rows.push(['Medicare (1.45% + 0.9% Addl)', '-' + fmtMoneyExact(res.medicareTax + res.addMedicareTax, c)]);
-        rows.push(['State Income Tax (' + res.stateCode + ')', '-' + fmtMoneyExact(res.stateTax, c)]);
+        rows.push([tx('ws_r2', 'Adjusted Gross Income (AGI)'), fmtMoneyExact(res.agi, c)]);
+        rows.push([tx('ws_r3', '2026 Standard Deduction (' + res.filingStatus.toUpperCase() + ')').replace('(SINGLE)', '(' + res.filingStatus.toUpperCase() + ')'), '-' + fmtMoneyExact(res.stdDeduction, c)]);
+        rows.push([tx('ws_r4', 'Federal Taxable Income'), fmtMoneyExact(res.fedTaxable, c)]);
+        rows.push([tx('ws_r5', 'Federal Income Tax (10% - 37%)'), '-' + fmtMoneyExact(res.fedTax, c)]);
+        rows.push([tx('ws_r6', 'Social Security (6.2% up to $184,500)'), '-' + fmtMoneyExact(res.ssTax, c)]);
+        rows.push([tx('ws_r7', 'Medicare (1.45% + 0.9% Addl)'), '-' + fmtMoneyExact(res.medicareTax + res.addMedicareTax, c)]);
+        rows.push([tx('ws_r8', 'State Income Tax (' + res.stateCode + ')').replace('(CA)', '(' + res.stateCode + ')'), '-' + fmtMoneyExact(res.stateTax, c)]);
         if (res.localTax > 0) rows.push(['Local City Tax (' + res.localPreset.toUpperCase() + ')', '-' + fmtMoneyExact(res.localTax, c)]);
         if (res.stateQuirkNote) rows.push(['State Pre-Tax Rule Note', res.stateQuirkNote]);
         if (res.roth401k > 0) rows.push(['Post-Tax Roth 401(k)', '-' + fmtMoneyExact(res.roth401k, c)]);
@@ -608,9 +616,9 @@
       if (res.extraWithholding > 0) {
         rows.push(['Extra Tax Withholding', '-' + fmtMoneyExact(res.extraWithholding, c)]);
       }
-      rows.push(['Total Taxes & Statutory Payroll', '-' + fmtMoneyExact(res.totalTax, c)]);
-      rows.push(['Effective Tax Rate', fmtPct(res.effectiveRate)]);
-      rows.push(['Net Annual Take-Home Pay', fmtMoneyExact(res.netAnnual, c)]);
+      rows.push([tx('ws_r9', 'Total Taxes & Statutory Payroll'), '-' + fmtMoneyExact(res.totalTax, c)]);
+      rows.push([tx('ws_r10', 'Effective Tax Rate'), fmtPct(res.effectiveRate)]);
+      rows.push([tx('ws_r11', 'Net Annual Take-Home Pay'), fmtMoneyExact(res.netAnnual, c)]);
       return rows;
     }
 
@@ -704,31 +712,31 @@
       setText(
         'res-net-annual',
         dirMode === 'n2g'
-          ? ('Req. Gross: ' + fmtMoney(res.grossAnnual, c) + '/yr | Net: ' + fmtMoney(res.netAnnual, c))
-          : ('Annual Net: ' + fmtMoney(res.netAnnual, c))
+          ? (tx('lbl_req_gross', 'Req. Gross:') + ' ' + fmtMoney(res.grossAnnual, c) + '/yr | ' + fmtMoney(res.netAnnual, c))
+          : (tx('lbl_annual_net', 'Annual Net:') + ' ' + fmtMoney(res.netAnnual, c))
       );
       setText('res-tax-period', fmtMoneyExact(taxPeriod, c) + ' ' + freqMeta.shortLabel);
-      setText('res-eff-rate', fmtPct(res.effectiveRate) + ' effective');
+      setText('res-eff-rate', fmtPct(res.effectiveRate) + ' ' + tx('lbl_effective', 'effective'));
       setText('res-fica-annual', fmtMoney(res.ficaTotal, c));
       setText('res-net-hourly', fmtMoneyExact(res.periods.hourly.net, c) + '/hr');
 
       var incomeSub = $('kpi-income-sub');
       if (incomeSub) {
         if (c === 'uk') {
-          incomeSub.innerHTML = 'Income Tax: <strong id="res-fed-tax">' +
+          incomeSub.innerHTML = escapeHtml(tx('lbl_income_tax', 'Income Tax:')) + ' <strong id="res-fed-tax">' +
             escapeHtml(fmtMoney(res.incomeTax, c)) + '</strong>' +
             (res.studentLoan > 0 ? ' | Loan: <strong>' + escapeHtml(fmtMoney(res.studentLoan, c)) + '</strong>' : '');
         } else if (c === 'au') {
-          incomeSub.innerHTML = 'Income Tax: <strong id="res-fed-tax">' +
+          incomeSub.innerHTML = escapeHtml(tx('lbl_income_tax', 'Income Tax:')) + ' <strong id="res-fed-tax">' +
             escapeHtml(fmtMoney(res.incomeTax, c)) + '</strong>';
         } else if (c === 'ca') {
-          incomeSub.innerHTML = 'Federal: <strong id="res-fed-tax">' +
-            escapeHtml(fmtMoney(res.fedTax, c)) + '</strong> | Prov: <strong id="res-state-tax">' +
+          incomeSub.innerHTML = escapeHtml(tx('lbl_fed', 'Federal:')) + ' <strong id="res-fed-tax">' +
+            escapeHtml(fmtMoney(res.fedTax, c)) + '</strong> | ' + escapeHtml(tx('lbl_prov', 'Prov:')) + ' <strong id="res-state-tax">' +
             escapeHtml(fmtMoney(res.provTax, c)) + '</strong>';
         } else {
           var stAndLocal = res.stateTax + res.localTax;
-          incomeSub.innerHTML = 'Federal: <strong id="res-fed-tax">' +
-            escapeHtml(fmtMoney(res.fedTax, c)) + '</strong> | State/Local: <strong id="res-state-tax">' +
+          incomeSub.innerHTML = escapeHtml(tx('lbl_fed', 'Federal:')) + ' <strong id="res-fed-tax">' +
+            escapeHtml(fmtMoney(res.fedTax, c)) + '</strong> | ' + escapeHtml(tx('lbl_state_local', 'State/Local:')) + ' <strong id="res-state-tax">' +
             escapeHtml(fmtMoney(stAndLocal, c)) + '</strong>';
         }
       } else {
@@ -737,8 +745,8 @@
       }
 
       updateStickyBar(
-        (dirMode === 'n2g' ? 'Req. Gross: ' + fmtMoney(res.grossAnnual, c) : 'Take-Home: ' + fmtMoneyExact(netPeriod, c) + freqMeta.shortLabel),
-        'Annual Net: ' + fmtMoney(res.netAnnual, c) + ' | Eff. Tax: ' + fmtPct(res.effectiveRate)
+        (dirMode === 'n2g' ? tx('lbl_req_gross', 'Req. Gross:') + ' ' + fmtMoney(res.grossAnnual, c) : tx('mob_take_home', 'Take-Home:') + ' ' + fmtMoneyExact(netPeriod, c) + freqMeta.shortLabel),
+        tx('lbl_annual_net', 'Annual Net:') + ' ' + fmtMoney(res.netAnnual, c) + ' | ' + tx('mob_eff_tax', 'Eff. Tax:') + ' ' + fmtPct(res.effectiveRate)
       );
 
       // Stacked distribution bar
@@ -757,12 +765,12 @@
       // Frequency Breakdown Table (#freq-table-body)
       var freqCols = getTableColCount('freq-table-body', 4);
       var freqKeys = [
-        ['annual', 'Annual'],
-        ['monthly', 'Monthly'],
-        ['semimonthly', 'Semi-Monthly'],
-        ['biweekly', 'Bi-Weekly'],
-        ['weekly', 'Weekly'],
-        ['hourly', 'Hourly']
+        ['annual', tx('freq_r1', 'Annual')],
+        ['monthly', tx('freq_r2', 'Monthly')],
+        ['semimonthly', tx('freq_r3', 'Semi-Monthly')],
+        ['biweekly', tx('freq_r4', 'Bi-Weekly')],
+        ['weekly', tx('freq_r5', 'Weekly')],
+        ['hourly', tx('freq_r6', 'Hourly')]
       ];
       var fHtml = '';
       for (var fk = 0; fk < freqKeys.length; fk++) {
@@ -785,7 +793,7 @@
       // Worksheet Breakdown (#worksheet-body)
       var wHtml = '';
       for (var r = 0; r < lastRows.length; r++) {
-        var isHi = lastRows[r][0] === 'Net Annual Take-Home Pay' || lastRows[r][0] === 'Required Gross Annual Salary';
+        var isHi = lastRows[r][0] === tx('ws_r11', 'Net Annual Take-Home Pay') || lastRows[r][0] === 'Required Gross Annual Salary';
         wHtml += '<tr' + (isHi ? ' class="row-highlight"' : '') + '><td>' +
           escapeHtml(lastRows[r][0]) + '</td><td class="num">' +
           escapeHtml(lastRows[r][1]) + '</td></tr>';

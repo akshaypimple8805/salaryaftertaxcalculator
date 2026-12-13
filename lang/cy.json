@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 Tax-Free + LITO (i ffur i $700)",
   "t8_r4_3": "2.0% Levy Medicare (i ffur i A$27,222)",
   "t8_r4_4": "A$95,000: A$74,080 net (22.0% tax)",
-  "s8_p2": "Mae ein engin hefyd yn tangnebu pwmp trethiad 60% lwfans personol y DU rhwng £100,000 a £125,140, brwnt 14% fed 2026 Ceanada hefyd CPP2 ($74.6k i $85k) a 16.5% lleihau Gwlador, a ffiwydd Staf 3 Awstralia + LITO + 2% Treth Medi."
+  "s8_p2": "Mae ein engin hefyd yn tangnebu pwmp trethiad 60% lwfans personol y DU rhwng £100,000 a £125,140, brwnt 14% fed 2026 Ceanada hefyd CPP2 ($74.6k i $85k) a 16.5% lleihau Gwlador, a ffiwydd Staf 3 Awstralia + LITO + 2% Treth Medi.",
+  "mob_see_result": "Gweld Canlyniad",
+  "mob_eff_tax": "Treth Eff:",
+  "lbl_annual_net": "Neth Blynyddol:",
+  "lbl_fed": "Ffederal:",
+  "lbl_state_local": "Trefeddol/Local:",
+  "lbl_income_tax": "Treth Incwm:",
+  "lbl_prov": "Talaith:",
+  "lbl_effective": "eff",
+  "lbl_req_gross": "Gross Gofynnol:",
+  "mob_take_home": "Cymorth Cartref:"
 }

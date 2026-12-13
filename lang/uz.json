@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 Tax-Free + LITO (g'ora $700 gacha)",
   "t8_r4_3": "2.0% Medicare Levy (A$27,222 g'ora shifokorlik)",
   "t8_r4_4": "A$95,000: A$74,080 netto (22.0% to'g'ridan-to'g'ri)",
-  "s8_p2": "Engineimiz UK 60% shaxsiy cheklov to‘xtash tuzilishi, Canada ning 2026-yil 14% davlat daromad bandi va CPP2 ($74.6k dan $85gacha), va Australia ning Stage 3 daromadlari + LITO + 2% Medicare Levy ni ham saqlab qoladi."
+  "s8_p2": "Engineimiz UK 60% shaxsiy cheklov to‘xtash tuzilishi, Canada ning 2026-yil 14% davlat daromad bandi va CPP2 ($74.6k dan $85gacha), va Australia ning Stage 3 daromadlari + LITO + 2% Medicare Levy ni ham saqlab qoladi.",
+  "mob_see_result": "Natijani ko'rish",
+  "mob_take_home": "To'la:",
+  "mob_eff_tax": "Eff. Soliq:",
+  "lbl_annual_net": "Yillik To'la:",
+  "lbl_state_local": "Shahriy/Mahalliy:",
+  "lbl_income_tax": "Doriy Soliq:",
+  "lbl_prov": "Viloyat:",
+  "lbl_effective": "efektiv",
+  "lbl_req_gross": "Talab Qilingan Brutto:",
+  "lbl_fed": "Federal"
 }

@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 Adómentes + LITO (igyekezete $700-ig)",
   "t8_r4_3": "2.0% Medicare levy (sárgás felett A$27,222)",
   "t8_r4_4": "A$95,000: A$74,080 nettó (22.0% adó)",
-  "s8_p2": "Az engineünk továbbá elkapja a UK 60% személyes-torlási szűrőt a £100,000 és £125,140 között, Kanada 2026-es 14% fed bérszegénységet plusz CPP2 ($74.6k to $85k) és Quebec 16.5% levonást, valamint Ausztrália Stage 3 arányok + LITO + 2% Orvosbiztosítási hozzájárulás."
+  "s8_p2": "Az engineünk továbbá elkapja a UK 60% személyes-torlási szűrőt a £100,000 és £125,140 között, Kanada 2026-es 14% fed bérszegénységet plusz CPP2 ($74.6k to $85k) és Quebec 16.5% levonást, valamint Ausztrália Stage 3 arányok + LITO + 2% Orvosbiztosítási hozzájárulás.",
+  "mob_see_result": "Eredmény megtekintése",
+  "mob_take_home": "Nettó:",
+  "mob_eff_tax": "Eff. adó:",
+  "lbl_annual_net": "Éves nettó:",
+  "lbl_state_local": "Állam/Helyi:",
+  "lbl_income_tax": "Jövedelemadó:",
+  "lbl_effective": "efektív",
+  "lbl_req_gross": "Szükséges bruttó:",
+  "lbl_fed": "Szövetségi:",
+  "lbl_prov": "Tartományi:"
 }

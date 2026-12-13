@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 Shule ya Sheria + LITO (kwa juu ya $700)",
   "t8_r4_3": "2.0% Levy ya Medicare (kuchagua juu ya A$27,222)",
   "t8_r4_4": "A$95,000: A$74,080 net (22.0% sheria)",
-  "s8_p2": "Engine yetu pia huchukua kodi ya UK ya 60% ya kipimo cha kawaida kati ya £100,000 na £125,140, kodi ya Canada ya 14% ya 2026 ya fed plus CPP2 ($74.6k hadi $85k) na abatement ya Quebec 16.5%, na rates ya Stage 3 ya Australia + LITO + 2% Medicare Levy."
+  "s8_p2": "Engine yetu pia huchukua kodi ya UK ya 60% ya kipimo cha kawaida kati ya £100,000 na £125,140, kodi ya Canada ya 14% ya 2026 ya fed plus CPP2 ($74.6k hadi $85k) na abatement ya Quebec 16.5%, na rates ya Stage 3 ya Australia + LITO + 2% Medicare Levy.",
+  "mob_see_result": "Tazama Matokeo",
+  "mob_take_home": "Kupata:",
+  "mob_eff_tax": "Kodi ya Asilimia:",
+  "lbl_annual_net": "Neti ya Mwaka:",
+  "lbl_fed": "Jamhuri:",
+  "lbl_state_local": "Mkoa/Wilaya:",
+  "lbl_income_tax": "Kodi ya Mapato:",
+  "lbl_prov": "Mkoa:",
+  "lbl_effective": "asili",
+  "lbl_req_gross": "Gross Inayohitajika:"
 }

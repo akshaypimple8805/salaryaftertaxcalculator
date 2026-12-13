@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 Tax-Free + LITO (hanggang $700)",
   "t8_r4_3": "2.0% Medicare Levy (shade-in above A$27,222)",
   "t8_r4_4": "A$95,000: A$74,080 net (22.0% buwis)",
-  "s8_p2": "Ang aming engine ay nakakakuha rin ng UK 60% personal-allowance taper trap sa pagitan ng £100,000 at £125,140, Canada's 14% 2026 fed bracket plus CPP2 ($74.6k hanggang $85k) at Quebec 16.5% abatement, at Australia's Stage 3 rates + LITO + 2% Medicare Levy."
+  "s8_p2": "Ang aming engine ay nakakakuha rin ng UK 60% personal-allowance taper trap sa pagitan ng £100,000 at £125,140, Canada's 14% 2026 fed bracket plus CPP2 ($74.6k hanggang $85k) at Quebec 16.5% abatement, at Australia's Stage 3 rates + LITO + 2% Medicare Levy.",
+  "mob_see_result": "Tingnan ang Resulta",
+  "lbl_annual_net": "Taunang Neto:",
+  "lbl_fed": "Pederal:",
+  "lbl_state_local": "Estado/Lokal:",
+  "lbl_income_tax": "Buwis sa Kita:",
+  "lbl_prov": "Lalawigan:",
+  "lbl_effective": "efektibo",
+  "lbl_req_gross": "Kinakailangang Gross:",
+  "mob_eff_tax": "Epektibong Buwis:",
+  "mob_take_home": "Ibawas:"
 }

@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 Thuế miễn phí + LITO (đến $700)",
   "t8_r4_3": "2.0% Thuế Medicare (cắt giảm trên A$27,222)",
   "t8_r4_4": "A$95,000: A$74,080 ròng (22.0% thuế)",
-  "s8_p2": "Công cụ của chúng tôi cũng bắt kẹt thuế thu nhập cá nhân 60% của Anh trong khoảng từ 100.000 đến 125.140 bảng, khung thuế liên bang 14% năm 2026 của Canada cộng CPP2 (74.600 đến 85.000 USD) và giảm trừ 16,5% của Quebec, cùng mức thuế giai đoạn 3 + LITO + phí Medicare 2% của Úc."
+  "s8_p2": "Công cụ của chúng tôi cũng bắt kẹt thuế thu nhập cá nhân 60% của Anh trong khoảng từ 100.000 đến 125.140 bảng, khung thuế liên bang 14% năm 2026 của Canada cộng CPP2 (74.600 đến 85.000 USD) và giảm trừ 16,5% của Quebec, cùng mức thuế giai đoạn 3 + LITO + phí Medicare 2% của Úc.",
+  "mob_see_result": "Xem kết quả",
+  "mob_take_home": "Thực lĩnh:",
+  "mob_eff_tax": "Thuế hiệu quả:",
+  "lbl_annual_net": "Thu nhập thuần hàng năm:",
+  "lbl_fed": "Liên bang:",
+  "lbl_state_local": "Bang/Dịa phương:",
+  "lbl_income_tax": "Thu thu nhập:",
+  "lbl_prov": "Tỉnh:",
+  "lbl_effective": "hiệu lực",
+  "lbl_req_gross": "Tổng thu nhập yêu cầu:"
 }

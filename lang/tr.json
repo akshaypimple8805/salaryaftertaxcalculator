@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 Vergi Muafiyeti + LITO (maksimum $700)",
   "t8_r4_3": "%2,0 Medicare Levy (A$27,222 üzeri aşama)",
   "t8_r4_4": "A$95,000: A$74,080 net (%22,0 vergi)",
-  "s8_p2": "Motorumuz ayrıca £100.000 ile £125.140 arasındaki UK %60 kişisel vergisiz indirim azaltma kancasını, Kanada'nın 2026 yılında %14 federal dilimini ve CPP2 ($74.6k ile $85k arasında) ile Quebec %16,5 azaltmasını ve Avustralya'nın 3. Aşama oranlarını + LITO + %2 Medicare Levy'yi de kapsar."
+  "s8_p2": "Motorumuz ayrıca £100.000 ile £125.140 arasındaki UK %60 kişisel vergisiz indirim azaltma kancasını, Kanada'nın 2026 yılında %14 federal dilimini ve CPP2 ($74.6k ile $85k arasında) ile Quebec %16,5 azaltmasını ve Avustralya'nın 3. Aşama oranlarını + LITO + %2 Medicare Levy'yi de kapsar.",
+  "mob_see_result": "Sonucu Gör",
+  "mob_take_home": "Net:",
+  "mob_eff_tax": "Etk. Vergi:",
+  "lbl_annual_net": "Yıllık Net:",
+  "lbl_state_local": "Eyalet/Yerel:",
+  "lbl_income_tax": "Gelir Vergisi:",
+  "lbl_prov": "İl:",
+  "lbl_effective": "etkili",
+  "lbl_req_gross": "Gereken Brüt:",
+  "lbl_fed": "Federal"
 }

@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 maksuvaba + LITO (kuni $700)",
   "t8_r4_3": "2,0% Medicare Levy (shade-in üle A$27,222)",
   "t8_r4_4": "A$95,000: A$74,080 net (22,0% tax)",
-  "s8_p2": "Meie süsteem ka tagab UK-i 60% isikuõiguse piiriseimine £100 000 ja £125 140 vahel, Kanadasse 2026. aasta liiga 14% liigaastane rühma lis CPP2 ($74 600 kuni $85 000) ja Quebeci 16,5% kompensatsioon, ning Australia Stage 3 tasemed + LITO + 2% sairalemaks."
+  "s8_p2": "Meie süsteem ka tagab UK-i 60% isikuõiguse piiriseimine £100 000 ja £125 140 vahel, Kanadasse 2026. aasta liiga 14% liigaastane rühma lis CPP2 ($74 600 kuni $85 000) ja Quebeci 16,5% kompensatsioon, ning Australia Stage 3 tasemed + LITO + 2% sairalemaks.",
+  "mob_see_result": "Vaata tulemust",
+  "mob_take_home": "Käibemaksuvaba:",
+  "mob_eff_tax": "Efektiivne maks:",
+  "lbl_annual_net": "Aastane neto:",
+  "lbl_fed": "Riiklik:",
+  "lbl_state_local": "Regionaalne/Kohalik:",
+  "lbl_income_tax": "Tulumaks:",
+  "lbl_effective": "efektiivne",
+  "lbl_req_gross": "Nõutav bruto:",
+  "lbl_prov": "Piirkond"
 }

@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18.200 Skatfri + LITO (op til $700)",
   "t8_r4_3": "2,0% Medicare-afgift (skygning over A$27.222)",
   "t8_r4_4": "A$95.000: A$74.080 netto (22,0% skat)",
-  "s8_p2": "Vores motor fanger også Storbritanniens 60% personfradragstrappet mellem 100.000 £ og 125.140 £, Canadas 14% føderale skatteklasse for 2026 plus CPP2 (74.600 $ til 85.000 $) og Quebecs 16,5% nedsættelse samt Australiens Stage 3-satser + LITO + 2% Medicare-afgift."
+  "s8_p2": "Vores motor fanger også Storbritanniens 60% personfradragstrappet mellem 100.000 £ og 125.140 £, Canadas 14% føderale skatteklasse for 2026 plus CPP2 (74.600 $ til 85.000 $) og Quebecs 16,5% nedsættelse samt Australiens Stage 3-satser + LITO + 2% Medicare-afgift.",
+  "mob_see_result": "Se resultat",
+  "mob_take_home": "Udbetaling:",
+  "mob_eff_tax": "Eff. skat:",
+  "lbl_annual_net": "Årlig netto:",
+  "lbl_state_local": "Stat/Lokal:",
+  "lbl_income_tax": "Indkomstskat:",
+  "lbl_effective": "effektiv",
+  "lbl_req_gross": "Krævet brutto:",
+  "lbl_fed": "Føderalt:",
+  "lbl_prov": "Provins:"
 }

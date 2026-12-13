@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18.200 lliure d'impost + LITO (fins a $700)",
   "t8_r4_3": "2,0% de taxa de Medicare (escala superior a A$27.222)",
   "t8_r4_4": "A$95.000: A$74.080 net (22,0% d'impostos)",
-  "s8_p2": "El nostre motor també captura la trampa de reducció del 60% de l'assegament personal del Regne Unit entre 100.000 i 125.140 £, la franja federal del 14% del Canadà el 2026 més CPP2 (de 74.600 a 85.000 $) i l'abatiment del 16,5% del Quebec, i les rates de l'Etapa 3 d'Austràlia més LITO + 2% de Contribució de Medicare."
+  "s8_p2": "El nostre motor també captura la trampa de reducció del 60% de l'assegament personal del Regne Unit entre 100.000 i 125.140 £, la franja federal del 14% del Canadà el 2026 més CPP2 (de 74.600 a 85.000 $) i l'abatiment del 16,5% del Quebec, i les rates de l'Etapa 3 d'Austràlia més LITO + 2% de Contribució de Medicare.",
+  "mob_see_result": "Veure Resultat",
+  "mob_take_home": "Net:",
+  "mob_eff_tax": "Imp. Efectiu:",
+  "lbl_annual_net": "Net Anual:",
+  "lbl_state_local": "Estatal/Local:",
+  "lbl_income_tax": "Impost Renda:",
+  "lbl_effective": "efectiu",
+  "lbl_req_gross": "Brut Req.",
+  "lbl_prov": "Provincial:",
+  "lbl_fed": "Federal"
 }

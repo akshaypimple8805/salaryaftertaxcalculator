@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 Tax-Free + LITO (up to $700)",
   "t8_r4_3": "2.0% Medicare Levy (shade-in above A$27,222)",
   "t8_r4_4": "A$95,000: A$74,080 net (22.0% tax)",
-  "s8_p2": "Mecanîsmê min li gund UK 60% têkiliyên xweşê li gund têkiliyên xweşê biguherin be têne £100.000 û £125.140, Canada 14% dîwaniya federa 2026 plus CPP2 ($74.6k to $85k) û Quebec 16.5% dîwaniya, û Australia Stage 3 rates + LITO + 2% Medicare Levy."
+  "s8_p2": "Mecanîsmê min li gund UK 60% têkiliyên xweşê li gund têkiliyên xweşê biguherin be têne £100.000 û £125.140, Canada 14% dîwaniya federa 2026 plus CPP2 ($74.6k to $85k) û Quebec 16.5% dîwaniya, û Australia Stage 3 rates + LITO + 2% Medicare Levy.",
+  "mob_see_result": "Dîtin Encam",
+  "mob_take_home": "Dastgirî:",
+  "mob_eff_tax": "Bajê Efektîf:",
+  "lbl_annual_net": "Salane Net:",
+  "lbl_state_local": "Dewlet/Herêmî:",
+  "lbl_income_tax": "Baja Comeyî:",
+  "lbl_prov": "Parêzgeh:",
+  "lbl_effective": "efektîf",
+  "lbl_req_gross": "Pêwîst Brût:",
+  "lbl_fed": "Federasyon:"
 }

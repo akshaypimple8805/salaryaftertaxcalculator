@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 Tax-Free + LITO (апошні дадаткі да $700)",
   "t8_r4_3": "2.0% Медыцынская ліва (з патрэбамі да $27,222)",
   "t8_r4_4": "A 95 000 долараў: 74080 $A 22.0% податку",
-  "s8_p2": "Наша аўтаматычнае каштоўнасці аўтаматызацыі таксама захоўвае ловушку 60% personal-allowance taper trap ў UK паміж £100,000 и £125,140, Канады 14% 2026 fed bracket plus CPP2 ($74.6k to $85k) і Quebec 16.5% абатмента, і Austraĺii Stage 3 rates + LITO + 2% Medicare Levy."
+  "s8_p2": "Наша аўтаматычнае каштоўнасці аўтаматызацыі таксама захоўвае ловушку 60% personal-allowance taper trap ў UK паміж £100,000 и £125,140, Канады 14% 2026 fed bracket plus CPP2 ($74.6k to $85k) і Quebec 16.5% абатмента, і Austraĺii Stage 3 rates + LITO + 2% Medicare Levy.",
+  "mob_see_result": "Паказаць вынік",
+  "mob_take_home": "На рукі:",
+  "mob_eff_tax": "Эф. падаток:",
+  "lbl_annual_net": "Годовы часты паход:",
+  "lbl_fed": "Федеральны:",
+  "lbl_state_local": "Дзяржаўны/месцовы:",
+  "lbl_income_tax": "Падаток на доход:",
+  "lbl_prov": "Прэвінцыя:",
+  "lbl_effective": "эфэктивны",
+  "lbl_req_gross": "Трэб. брутто:"
 }

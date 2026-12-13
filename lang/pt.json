@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18.200 Isento de Imposto + LITO (até $700)",
   "t8_r4_3": "2,0% Taxa do Medicare (acima de A$27.222)",
   "t8_r4_4": "A$95.000: A$74.080 líquido (22,0% de imposto)",
-  "s8_p2": "Nosso motor também captura a armadilha de redução de 60% do allowance pessoal no Reino Unido entre £100.000 e £125.140, a faixa federal de 14% do Canadá em 2026 mais CPP2 ($74.6k a $85k) e o abatimento de 16,5% do Quebec, e as taxas Stage 3 da Austrália + LITO + 2% de Taxa de Medicare."
+  "s8_p2": "Nosso motor também captura a armadilha de redução de 60% do allowance pessoal no Reino Unido entre £100.000 e £125.140, a faixa federal de 14% do Canadá em 2026 mais CPP2 ($74.6k a $85k) e o abatimento de 16,5% do Quebec, e as taxas Stage 3 da Austrália + LITO + 2% de Taxa de Medicare.",
+  "mob_see_result": "Ver Resultado",
+  "mob_take_home": "Líquido:",
+  "mob_eff_tax": "Imp. Efetivo:",
+  "lbl_annual_net": "Líquido Anual:",
+  "lbl_state_local": "Estadual/Local:",
+  "lbl_income_tax": "Imposto de Renda:",
+  "lbl_effective": "efetivo",
+  "lbl_req_gross": "Bruto Necessário:",
+  "lbl_fed": "Federal",
+  "lbl_prov": "Prov:"
 }

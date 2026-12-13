@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18.200 Ez taxatzeko + LITO (hasta $700)",
   "t8_r4_3": "2.0% Medicare Levy (A$27.222 baino handiagoan)",
   "t8_r4_4": "A$95.000: A$74.080 neto (22.0% kanpa)",
-  "s8_p2": "Gure motorak UK-ko 60% pertsonal-eskubideen eredu-trapa ere eskaintzen du £100,000 eta £125,140 artean, Kanada-ko 14% 2026ko federa-tasa CPP2 ($74.6ketik $85kera) eta Quebec-ko 16.5% abatuzpena, eta Australiako Stage 3-tasak + LITO + 2% Medicare Levy-ak."
+  "s8_p2": "Gure motorak UK-ko 60% pertsonal-eskubideen eredu-trapa ere eskaintzen du £100,000 eta £125,140 artean, Kanada-ko 14% 2026ko federa-tasa CPP2 ($74.6ketik $85kera) eta Quebec-ko 16.5% abatuzpena, eta Australiako Stage 3-tasak + LITO + 2% Medicare Levy-ak.",
+  "mob_see_result": "Emaitza ikusi",
+  "mob_take_home": "Netoa:",
+  "mob_eff_tax": "Efektiboa:",
+  "lbl_annual_net": "Urte netoa:",
+  "lbl_fed": "Estatuko:",
+  "lbl_state_local": "Estatuko/Lokala:",
+  "lbl_income_tax": "Azkena:",
+  "lbl_prov": "Probintzia:",
+  "lbl_effective": "efektiboa",
+  "lbl_req_gross": "Beharrezkoa bruto:"
 }

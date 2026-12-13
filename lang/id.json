@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 Tanpa Pajak + LITO (hingga $700)",
   "t8_r4_3": "2.0% Medicare Levy (atas A$27,222)",
   "t8_r4_4": "A$95,000: A$74,080 bersih (22.0% pajak)",
-  "s8_p2": "Mesin kami juga menangkap jebakan penurunan tunjangan pribadi 60% Inggris antara £100.000 dan £125.140, korsi federal Kanada 14% tahun 2026 dengan CPP2 ($74.600 hingga $85.000) dan pengurangan Quebec 16,5%, serta tarif Stage 3 Australia + LITO + 2% Medicare Levy."
+  "s8_p2": "Mesin kami juga menangkap jebakan penurunan tunjangan pribadi 60% Inggris antara £100.000 dan £125.140, korsi federal Kanada 14% tahun 2026 dengan CPP2 ($74.600 hingga $85.000) dan pengurangan Quebec 16,5%, serta tarif Stage 3 Australia + LITO + 2% Medicare Levy.",
+  "mob_see_result": "Lihat Hasil",
+  "mob_take_home": "Bersih Terima:",
+  "mob_eff_tax": "Pajak Efektif:",
+  "lbl_annual_net": "Neto Tahunan:",
+  "lbl_state_local": "Negeri/Lokal:",
+  "lbl_income_tax": "Pajak Penghasilan:",
+  "lbl_prov": "Provinsi:",
+  "lbl_effective": "efektif",
+  "lbl_req_gross": "Gross Dibutuhkan:",
+  "lbl_fed": "Federal:"
 }

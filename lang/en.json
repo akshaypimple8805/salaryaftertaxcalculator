@@ -89,7 +89,7 @@
   "trust_3_p": "Last updated: December 12, 2026. Every calculation runs strictly inside your browser with no account signup, blurred results, or server uploads.",
   "author_bio": "Built and verified by Akshay Pimple against IRS Publication 15-T, Notice 2025-67, Rev. Proc. 2025-32, HMRC 2026/27 PAYE rates, CRA 2026 payroll tables, and ATO 2026-27 schedules.",
   "ad_label": "Advertisement",
-  "guide_h2": "How to Calculate Salary After Tax in 2026 (Federal, FICA, State & UK/CA/AU)",
+  "guide_h2": "Complete 2026 Salary After Tax & Paycheck Guide (Brackets, 401k, Bonus & Global PAYE)",
   "guide_s1_h2": "How Much Is Take-Home Pay at $50k, $75k, $100k, and $150k?",
   "guide_s2_h2": "2026 US Federal Income Tax Brackets, Standard Deductions & FICA Wage Cap",
   "guide_s3_h2": "How Pay Frequency Changes Each Paycheck (Weekly vs. Bi-Weekly vs. Semi-Monthly)",
@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 Tax-Free + LITO (up to $700)",
   "t8_r4_3": "2.0% Medicare Levy (shade-in above A$27,222)",
   "t8_r4_4": "A$95,000: A$74,080 net (22.0% tax)",
-  "s8_p2": "Our engine also captures the UK 60% personal-allowance taper trap between £100,000 and £125,140, Canada's 14% 2026 fed bracket plus CPP2 ($74.6k to $85k) and Quebec 16.5% abatement, and Australia's Stage 3 rates + LITO + 2% Medicare Levy."
+  "s8_p2": "Our engine also captures the UK 60% personal-allowance taper trap between £100,000 and £125,140, Canada's 14% 2026 fed bracket plus CPP2 ($74.6k to $85k) and Quebec 16.5% abatement, and Australia's Stage 3 rates + LITO + 2% Medicare Levy.",
+  "mob_see_result": "See Result",
+  "mob_take_home": "Take-Home:",
+  "mob_eff_tax": "Eff. Tax:",
+  "lbl_annual_net": "Annual Net:",
+  "lbl_fed": "Federal:",
+  "lbl_state_local": "State/Local:",
+  "lbl_income_tax": "Income Tax:",
+  "lbl_prov": "Prov:",
+  "lbl_effective": "effective",
+  "lbl_req_gross": "Req. Gross:"
 }

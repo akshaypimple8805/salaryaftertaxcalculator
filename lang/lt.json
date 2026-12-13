@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 mokesčių neapmokestinamas + LITO (iki $700)",
   "t8_r4_3": "2,0 % Medicare įmoka (didėja virš A$27,222)",
   "t8_r4_4": "A$95,000: A$74,080 neto (22,0 % mokesčių)",
-  "s8_p2": "Mūsų įrenginys taip pat įsaugo UK 60% personalinei pralaidai apribojimo įsivaizdijimą tarp £100 000 ir £125 140, Kanados 2026 m. 14% šaldytosios pajamos grandinės plus CPP2 ($74.6k iki $85k) ir Quebec 16.5% atmoko, bei Australijos Stage 3 rates + LITO + 2% Medicare Levy."
+  "s8_p2": "Mūsų įrenginys taip pat įsaugo UK 60% personalinei pralaidai apribojimo įsivaizdijimą tarp £100 000 ir £125 140, Kanados 2026 m. 14% šaldytosios pajamos grandinės plus CPP2 ($74.6k iki $85k) ir Quebec 16.5% atmoko, bei Australijos Stage 3 rates + LITO + 2% Medicare Levy.",
+  "mob_see_result": "Matyti rezultatus",
+  "mob_take_home": "Išmokėta:",
+  "mob_eff_tax": "Ef. mokestis:",
+  "lbl_annual_net": "Metinis neto:",
+  "lbl_fed": "Federalinė:",
+  "lbl_state_local": "Valstybės/vietinė:",
+  "lbl_income_tax": "Pajamų mokestis:",
+  "lbl_effective": "efektyvus",
+  "lbl_req_gross": "Reikalingas bruto:",
+  "lbl_prov": "Pav:"
 }

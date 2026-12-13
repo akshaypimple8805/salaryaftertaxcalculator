@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 Exento + LITO (hasta $700)",
   "t8_r4_3": "2.0% Impuesto Medicare (umbral superior a A$27,222)",
   "t8_r4_4": "A$95,000: A$74,080 net (22.0% impuesto)",
-  "s8_p2": "Nuestro motor también captura la trampa de reducción del subsidio personal del 60% del Reino Unido entre £100,000 y £125,140, el tramo federal del 14% de Canadá para 2026 más CPP2 ($74.6k a $85k) y la abolición del 16.5% de Quebec, y las tasas de la Etapa 3 de Australia más LITO y el 2% del Impuesto de Medicare."
+  "s8_p2": "Nuestro motor también captura la trampa de reducción del subsidio personal del 60% del Reino Unido entre £100,000 y £125,140, el tramo federal del 14% de Canadá para 2026 más CPP2 ($74.6k a $85k) y la abolición del 16.5% de Quebec, y las tasas de la Etapa 3 de Australia más LITO y el 2% del Impuesto de Medicare.",
+  "mob_see_result": "Ver resultado",
+  "mob_take_home": "Sueldo neto:",
+  "mob_eff_tax": "Imp. efectivo:",
+  "lbl_annual_net": "Neto anual:",
+  "lbl_state_local": "Estatal/Local:",
+  "lbl_income_tax": "Impuesto sobre la renta:",
+  "lbl_effective": "efectivo",
+  "lbl_req_gross": "Bruto requerido:",
+  "lbl_fed": "Federal",
+  "lbl_prov": "Prov:"
 }

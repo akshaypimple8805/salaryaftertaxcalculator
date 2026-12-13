@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 Brez porekla + LITO (do $700)",
   "t8_r4_3": "2.0% Medicare Levy (izstop nad A$27,222)",
   "t8_r4_4": "A$95,000: A$74,080 net (22.0% davčna porekla)",
-  "s8_p2": "Naš sistem obsegja tudi britanski 60% padec osebnega odštevanja med 100.000 £ in 125.140 £, kanadsko 14% federalno stopnjo za 2026 plus CPP2 (74.600 $ do 85.000 $) in quebecsko 16,5% znižanje ter avstralske stopnje Stopnje 3 + LITO + 2% Medicare Levy."
+  "s8_p2": "Naš sistem obsegja tudi britanski 60% padec osebnega odštevanja med 100.000 £ in 125.140 £, kanadsko 14% federalno stopnjo za 2026 plus CPP2 (74.600 $ do 85.000 $) in quebecsko 16,5% znižanje ter avstralske stopnje Stopnje 3 + LITO + 2% Medicare Levy.",
+  "mob_see_result": "Poglej rezultat",
+  "mob_take_home": "Neto plača:",
+  "mob_eff_tax": "Eff. davčna stopnja:",
+  "lbl_annual_net": "Letni neto:",
+  "lbl_fed": "Federalno:",
+  "lbl_state_local": "Državno/lokalno:",
+  "lbl_income_tax": "Dohodnina:",
+  "lbl_prov": "Provincija:",
+  "lbl_effective": "efektivno",
+  "lbl_req_gross": "Zahtevano bruto:"
 }

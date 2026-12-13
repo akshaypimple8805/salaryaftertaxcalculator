@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 Skjótlaus þjónusta + LITO (upp í $700)",
   "t8_r4_3": "2.0% Læknisavgift (skjótin over A$27,222)",
   "t8_r4_4": "A$95,000: A$74,080 einkunn (22.0% eignaskatt)",
-  "s8_p2": "Vél okkar tekur líka til af stórbretasku 60% á Bretlandi milli £100.000 og £125.140, Kanadas 14% 2026 federálsstigi og CPP2 ($74.6k til $85k) og Kébec 16,5% afslætti, ásamt Austurríki Stage 3 skattsatvum + LITO + 2% Medicare Levy."
+  "s8_p2": "Vél okkar tekur líka til af stórbretasku 60% á Bretlandi milli £100.000 og £125.140, Kanadas 14% 2026 federálsstigi og CPP2 ($74.6k til $85k) og Kébec 16,5% afslætti, ásamt Austurríki Stage 3 skattsatvum + LITO + 2% Medicare Levy.",
+  "mob_see_result": "Sjá niðurstöðu",
+  "mob_take_home": "Heimiliskjör:",
+  "mob_eff_tax": "Gildandi skattur:",
+  "lbl_annual_net": "Ársnet:",
+  "lbl_fed": "Ríkisskattur:",
+  "lbl_state_local": "Staðar-/sveitarfélagsskattur:",
+  "lbl_income_tax": "Tekjuskattur:",
+  "lbl_effective": "gildandi",
+  "lbl_req_gross": "Krafist bruttu:",
+  "lbl_prov": "Sveit:"
 }

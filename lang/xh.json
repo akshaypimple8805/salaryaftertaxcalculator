@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 Tax-Free + LITO (up to $700)",
   "t8_r4_3": "2.0% Medicare Levy (shade-in above A$27,222)",
   "t8_r4_4": "A$95,000: A$74,080 net (22.0% tax)",
-  "s8_p2": "I-engine yethu iyayiqeqesha nge-60% personal-allowance taper trap ye-UK phakathi kwe£100,000 nase£125,140, i-14% 2026 fed bracket ye-Canada ngeCPP2 ($74.6k kuya ku-$85k) nengxaki ye-16.5% abatement ye-Quebec, nengxaki ye-Stage 3 rates + LITO + 2% Medicare Levy ye-Australia."
+  "s8_p2": "I-engine yethu iyayiqeqesha nge-60% personal-allowance taper trap ye-UK phakathi kwe£100,000 nase£125,140, i-14% 2026 fed bracket ye-Canada ngeCPP2 ($74.6k kuya ku-$85k) nengxaki ye-16.5% abatement ye-Quebec, nengxaki ye-Stage 3 rates + LITO + 2% Medicare Levy ye-Australia.",
+  "mob_see_result": "Wenza",
+  "mob_take_home": "I-Inkomali eNdalo:",
+  "mob_eff_tax": "I-Teksi eNqaba:",
+  "lbl_annual_net": "I-Inkomali yonyaka:",
+  "lbl_state_local": "Iziphondo/Lokhu:",
+  "lbl_income_tax": "I-Teksi yeMali:",
+  "lbl_effective": "eNqaba",
+  "lbl_req_gross": "I-Gross eKufuneka:",
+  "lbl_fed": "Zenkamva:",
+  "lbl_prov": "Iphondo:"
 }

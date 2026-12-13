@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 pa taksa + LITO (për deri në $700)",
   "t8_r4_3": "2,0% taksa Medicare (shfaqje mbi A$27,222)",
   "t8_r4_4": "A$95,000: A$74,080 neto (22,0% taksa)",
-  "s8_p2": "Motorja jonë merr në parasirë dhe kapjen 60% të zhvendosjes së lejeje personore në UK midis £100,000 dhe £125,140, braketin 14% fedër 2026 në Kanada dhe CPP2 ($74.6k deri në $85k) dhe abatmentin 16.5% në Quebec, dhe rritjet e fazës 3 në Australi + LITO + 2% taksi Medicare."
+  "s8_p2": "Motorja jonë merr në parasirë dhe kapjen 60% të zhvendosjes së lejeje personore në UK midis £100,000 dhe £125,140, braketin 14% fedër 2026 në Kanada dhe CPP2 ($74.6k deri në $85k) dhe abatmentin 16.5% në Quebec, dhe rritjet e fazës 3 në Australi + LITO + 2% taksi Medicare.",
+  "mob_see_result": "Shiko Rezultatën",
+  "mob_take_home": "Paga neto:",
+  "mob_eff_tax": "Taksi efektive:",
+  "lbl_annual_net": "Paga netë vjetore:",
+  "lbl_fed": "Federale:",
+  "lbl_state_local": "Shtetërore/Lokale:",
+  "lbl_income_tax": "Taksi të venitit:",
+  "lbl_effective": "efektive",
+  "lbl_req_gross": "Paga bruto kërkuar:",
+  "lbl_prov": "Vend:"
 }

@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18.200 impoz-free + LITO (până la $700)",
   "t8_r4_3": "2,0% taxa Medicare (shade-in deasupra A$27.222)",
   "t8_r4_4": "A$95.000: A$74.080 net (22,0% impoz)",
-  "s8_p2": "Engine-ul nostru captă și trap-ul personal-allowance UK de 60% dintre £100.000 și £125.140, bracketul federațional canadian de 14% pentru 2026 plus CPP2 ($74.6k la $85k) și abaterea Quebec de 16.5%, precum și ratele Stage 3 din Australia + LITO + taxa de 2% Medicare Levy."
+  "s8_p2": "Engine-ul nostru captă și trap-ul personal-allowance UK de 60% dintre £100.000 și £125.140, bracketul federațional canadian de 14% pentru 2026 plus CPP2 ($74.6k la $85k) și abaterea Quebec de 16.5%, precum și ratele Stage 3 din Australia + LITO + taxa de 2% Medicare Levy.",
+  "mob_see_result": "Vezi Rezultatul",
+  "mob_take_home": "Net:",
+  "mob_eff_tax": "Tax. Eficientă:",
+  "lbl_annual_net": "Net Anual:",
+  "lbl_state_local": "Stat/Local:",
+  "lbl_income_tax": "Impozit pe Venit:",
+  "lbl_effective": "eficientă",
+  "lbl_req_gross": "Brut Necesar:",
+  "lbl_prov": "Prov:",
+  "lbl_fed": "Federal:"
 }

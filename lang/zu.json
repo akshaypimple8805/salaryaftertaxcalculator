@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 Tax-Free + LITO (up to $700)",
   "t8_r4_3": "2.0% Medicare Levy (shade-in above A$27,222)",
   "t8_r4_4": "A$95,000: A$74,080 net (22.0% tax)",
-  "s8_p2": "I-engine yethu iyakwazi ukufaka i-UK 60% personal-allowance taper trap phakathi kwe-£100,000 kanye ne-£125,140, i-Canada 14% 2026 fed bracket plus CPP2 ($74.6k kuya ku-$85k) kanye ne-Quebec 16.5% abatement, kanye ne-Australia Stage 3 rates + LITO + 2% Medicare Levy."
+  "s8_p2": "I-engine yethu iyakwazi ukufaka i-UK 60% personal-allowance taper trap phakathi kwe-£100,000 kanye ne-£125,140, i-Canada 14% 2026 fed bracket plus CPP2 ($74.6k kuya ku-$85k) kanye ne-Quebec 16.5% abatement, kanye ne-Australia Stage 3 rates + LITO + 2% Medicare Levy.",
+  "mob_see_result": "Buka Impahla",
+  "mob_take_home": "I-Inkomile yokuthi uyakha:",
+  "mob_eff_tax": "I-Tax ephakeme:",
+  "lbl_annual_net": "I-Inkomile yonyaka:",
+  "lbl_state_local": "Iziphambili neMisebenzi:",
+  "lbl_income_tax": "I-Tax yemali:",
+  "lbl_req_gross": "I-Gross eKhilomwe:",
+  "lbl_fed": "YaseNtshona:",
+  "lbl_prov": "Iphro:",
+  "lbl_effective": "eyasebenza"
 }

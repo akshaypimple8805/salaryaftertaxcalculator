@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18.200 Steuerfrei + LITO (bis zu $700)",
   "t8_r4_3": "2,0% Medicare Levelling (über A$27.222)",
   "t8_r4_4": "A$95.000: A$74.080 Nettogehalt (22,0% Steuer)",
-  "s8_p2": "Unser Motor erfasst zudem die britische Falle der 60 %-Persönlichen-Freibetrags-Taper zwischen 100.000 £ und 125.140 £, die kanadische Bundessteuer von 14 % für 2026 plus CPP2 (74.600 $ bis 85.000 $) und die Quebec-Abattement von 16,5 %, sowie die australischen Stage-3-Sätze + LITO + 2 % Medicare-Levy."
+  "s8_p2": "Unser Motor erfasst zudem die britische Falle der 60 %-Persönlichen-Freibetrags-Taper zwischen 100.000 £ und 125.140 £, die kanadische Bundessteuer von 14 % für 2026 plus CPP2 (74.600 $ bis 85.000 $) und die Quebec-Abattement von 16,5 %, sowie die australischen Stage-3-Sätze + LITO + 2 % Medicare-Levy.",
+  "mob_see_result": "Ergebnis anzeigen",
+  "mob_take_home": "Netto:",
+  "mob_eff_tax": "Eff. Steuer:",
+  "lbl_annual_net": "Jahresnetto:",
+  "lbl_fed": "Bund:",
+  "lbl_state_local": "Staat/Lokal:",
+  "lbl_income_tax": "Einkommensteuer:",
+  "lbl_prov": "Provinz:",
+  "lbl_effective": "effektiv",
+  "lbl_req_gross": "Erforderliches Brutto:"
 }

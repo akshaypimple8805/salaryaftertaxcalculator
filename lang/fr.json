@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18 200 Non imposable + LITO (jusqu'à 700 $)",
   "t8_r4_3": "Taxe de 2,0 % Medicare (débrayage au-dessus de A$27 222)",
   "t8_r4_4": "A$95 000 : A$74 080 net (22,0% d'imposition)",
-  "s8_p2": "Notre moteur prend également en compte le piège de la tranche d'imposition de 60 % du Royaume-Uni entre 100 000 £ et 125 140 £, la tranche fédérale canadienne de 14 % pour 2026 plus le CPP2 (de 74 600 $ à 85 000 $) et l'abattement québécois de 16,5 %, ainsi que les taux de l'étape 3 australiens, le LITO et la taxe Medicare de 2 %."
+  "s8_p2": "Notre moteur prend également en compte le piège de la tranche d'imposition de 60 % du Royaume-Uni entre 100 000 £ et 125 140 £, la tranche fédérale canadienne de 14 % pour 2026 plus le CPP2 (de 74 600 $ à 85 000 $) et l'abattement québécois de 16,5 %, ainsi que les taux de l'étape 3 australiens, le LITO et la taxe Medicare de 2 %.",
+  "mob_see_result": "Voir le résultat",
+  "mob_take_home": "Net à payer:",
+  "mob_eff_tax": "Taux d'imposition effectif:",
+  "lbl_annual_net": "Revenu net annuel:",
+  "lbl_fed": "Fédéral:",
+  "lbl_state_local": "État/Local:",
+  "lbl_income_tax": "Impôt sur le revenu:",
+  "lbl_effective": "effectif",
+  "lbl_req_gross": "Brut requis:",
+  "lbl_prov": "Prov. :"
 }

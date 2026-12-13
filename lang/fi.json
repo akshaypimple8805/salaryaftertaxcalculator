@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18 200 verovapaa + LITO (jopa 700 dollaria)",
   "t8_r4_3": "2,0 % Medicare-maksu (asteittain yli A$27 222)",
   "t8_r4_4": "A$95 000: A$74 080 nettona (22,0 % veroja)",
-  "s8_p2": "Koneemme käsittelee myös Britannian 60 % henkilökohtaisen verovähennyksen miinaharjan välillä 100 000 ja 125 140 puntaa, Kanadan vuoden 2026 federaalinen 14 % veroprosentti plus CPP2 (74 600–85 000 dollaria) ja Quebécin 16,5 %:n alennus, sekä Australian Stage 3 -veroprosentit + LITO + 2 %:n sairausvakuutumaksu."
+  "s8_p2": "Koneemme käsittelee myös Britannian 60 % henkilökohtaisen verovähennyksen miinaharjan välillä 100 000 ja 125 140 puntaa, Kanadan vuoden 2026 federaalinen 14 % veroprosentti plus CPP2 (74 600–85 000 dollaria) ja Quebécin 16,5 %:n alennus, sekä Australian Stage 3 -veroprosentit + LITO + 2 %:n sairausvakuutumaksu.",
+  "mob_see_result": "Näytä tulos",
+  "mob_take_home": "Käteen jäävä:",
+  "mob_eff_tax": "Eff. vero:",
+  "lbl_annual_net": "Vuosittainen netto:",
+  "lbl_fed": "Liittovaltio:",
+  "lbl_state_local": "Osavaltio/paikallinen:",
+  "lbl_income_tax": "Tulovero:",
+  "lbl_prov": "Maakunta:",
+  "lbl_effective": "tehokas",
+  "lbl_req_gross": "Vaadittu brutto:"
 }

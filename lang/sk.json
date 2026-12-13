@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 daňovo voľné + LITO (až $700)",
   "t8_r4_3": "2,0 % Medicare Levy (nad A$27,222)",
   "t8_r4_4": "A$95,000: A$74,080 čistého (22,0 % daň)",
-  "s8_p2": "Náš engine zachytáva aj anglicky 60% pasti na osobnú daňovú slevu medzi £100 000 a £125 140, kanadsku 14% hrubú štúpenú sťažbu pre rok 2026 plus CPP2 (74,6 tis. až 85 tis. CAD) a quebeckú 16,5% slevu, a austrálske Stage 3 sadzby + LITO + 2% zdravotnícku poistnú daň."
+  "s8_p2": "Náš engine zachytáva aj anglicky 60% pasti na osobnú daňovú slevu medzi £100 000 a £125 140, kanadsku 14% hrubú štúpenú sťažbu pre rok 2026 plus CPP2 (74,6 tis. až 85 tis. CAD) a quebeckú 16,5% slevu, a austrálske Stage 3 sadzby + LITO + 2% zdravotnícku poistnú daň.",
+  "mob_see_result": "Pozrieť výsledok",
+  "mob_take_home": "Čistý príjem:",
+  "mob_eff_tax": "Efektívna daň:",
+  "lbl_annual_net": "Ročný čistý príjem:",
+  "lbl_fed": "Federálna daň:",
+  "lbl_state_local": "Státna/miestna daň:",
+  "lbl_income_tax": "Daň z príjmov:",
+  "lbl_prov": "Provincie:",
+  "lbl_effective": "efektívna",
+  "lbl_req_gross": "Požadovaný hrubý príjem:"
 }

@@ -232,5 +232,15 @@
   "t8_r2_3": "Nkọọcha 1 NIC: 8% (£12,570 ịga £50,270) + 2% ọtụtụ + Nkwado Akwụkwọ",
   "t8_r3_3": "CPP 5.95% ($3.5k nke $74.6k) + CPP2 4% ($85k) + EI 1.63% ($68.9k)",
   "s7_p2": "Na ụlọ mkpụrụ ụbara na ụbara $184,500 Social Security gbaa ụdị ọrụ ọrụ, ụfọdụ Calculation Mode bụ Net to Gross gbaa ụlọ akụkọ ọrụ binary 64-ụtụtụ ịtụtụ ọrụ ị bụrụ ụbara ọrụ gị dị ka gị na-achọ.",
-  "g_intro": "Ụzọ ịhụ ụgwọ isi dịka ụgwọ nke neta bụ ịhapụ ụgwọ ọrụ ọkachamara dịka ụgwọ isi ọrụ, ụgwọ isi ọrụ na-akwado, na ụgwọ isi ọrụ obodo, ma ọ bụ ịtinye n'ụzọ ọrụ ọrụ dịka ọrụ ọrụ. Ọ bụrụ na ọ bụla na-echekwa 2026 gara 2027."
+  "g_intro": "Ụzọ ịhụ ụgwọ isi dịka ụgwọ nke neta bụ ịhapụ ụgwọ ọrụ ọkachamara dịka ụgwọ isi ọrụ, ụgwọ isi ọrụ na-akwado, na ụgwọ isi ọrụ obodo, ma ọ bụ ịtinye n'ụzọ ọrụ ọrụ dịka ọrụ ọrụ. Ọ bụrụ na ọ bụla na-echekwa 2026 gara 2027.",
+  "mob_see_result": "Bia gbakọ ọrụ",
+  "lbl_state_local": "Ụwa/Ọrụ Ala:",
+  "lbl_income_tax": "Ọrụ Ego:",
+  "mob_take_home": "Nke Iga Na Aka:",
+  "mob_eff_tax": "Taxi Dị Mfe:",
+  "lbl_annual_net": "Afọ Net:",
+  "lbl_prov": "Steeti:",
+  "lbl_effective": "dị mfe",
+  "lbl_req_gross": "Gross Ebechiri:",
+  "lbl_fed": "Ọha:"
 }

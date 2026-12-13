@@ -232,5 +232,15 @@
   "t8_r4_3": "2.0% Medicare Levy (shade-in above A$27,222)",
   "t8_r4_4": "A$95,000: A$74,080 net (22.0% tax)",
   "s8_p2": "Engine yacu ikora n’ikoresha UK 60% y’ipimo ry’ipimo ry’ibyo bafite mu £100,000 ku £125,140, Canada 14% ya 2026 fed bracket plus CPP2 ($74.6k to $85k) and Quebec 16.5% abatement, and Australia Stage 3 rates + LITO + 2% Medicare Levy.",
-  "t8_r2_3": "Icyumba 1 NIC: 8% (£12,570 ku £50,270) + 2% ku kure + Ihindura ry’ishuri"
+  "t8_r2_3": "Icyumba 1 NIC: 8% (£12,570 ku £50,270) + 2% ku kure + Ihindura ry’ishuri",
+  "mob_see_result": "Hitamo Amasomo",
+  "mob_take_home": "Kugira:",
+  "mob_eff_tax": "Impuzu:",
+  "lbl_annual_net": "Neti ya mwaka:",
+  "lbl_fed": "Federe:",
+  "lbl_state_local": "Intebe/Icyaro:",
+  "lbl_income_tax": "Impuza y'akazi:",
+  "lbl_effective": "byose",
+  "lbl_req_gross": "Gross yashoboye:",
+  "lbl_prov": "Intara:"
 }

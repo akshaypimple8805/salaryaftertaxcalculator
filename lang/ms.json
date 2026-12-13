@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 Bebas Cukai + LITO (hingga $700)",
   "t8_r4_3": "2.0% Cukai Medicare (puncak di atas A$27,222)",
   "t8_r4_4": "A$95,000: A$74,080 bersih (22.0% cukai)",
-  "s8_p2": "Mesin kami juga menangkap jurang cukai peribadi 60% UK antara £100,000 dan £125,140, suku 14% fed 2026 Canada plus CPP2 ($74.6k to $85k) dan penurunan 16.5% Quebec, serta kadar Stage 3 Australia + LITO + 2% Medicare Levy."
+  "s8_p2": "Mesin kami juga menangkap jurang cukai peribadi 60% UK antara £100,000 dan £125,140, suku 14% fed 2026 Canada plus CPP2 ($74.6k to $85k) dan penurunan 16.5% Quebec, serta kadar Stage 3 Australia + LITO + 2% Medicare Levy.",
+  "mob_see_result": "Lihat Keputusan",
+  "mob_take_home": "Bersih Terima:",
+  "mob_eff_tax": "Cukai Efektif:",
+  "lbl_annual_net": "Bersih Tahunan:",
+  "lbl_fed": "Persekutuan:",
+  "lbl_state_local": "Negeri/Lokal:",
+  "lbl_income_tax": "Cukai Pendapatan:",
+  "lbl_prov": "Provinsi:",
+  "lbl_effective": "efektif",
+  "lbl_req_gross": "Kotor Diperlukan:"
 }

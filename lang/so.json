@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18,200 Tax-Free + LITO (up to $700)",
   "t8_r4_3": "2.0% Medicare Levy (shade-in above A$27,222)",
   "t8_r4_4": "A$95,000: A$74,080 net (22.0% tax)",
-  "s8_p2": "Engine-ka ayaga sameeyaa taper trap-ka personal-allowance ee UK-ka 60% ka dib u dhawaaqay £100,000 iyo £125,140, bracket-ka fed-ka Canada 2026 14% oo CPP2 ($74.6k ilaa $85k) iyo abatement-ka Quebec 16.5%, iyo rates-ka Stage 3 ee Australia + LITO + 2% Medicare Levy."
+  "s8_p2": "Engine-ka ayaga sameeyaa taper trap-ka personal-allowance ee UK-ka 60% ka dib u dhawaaqay £100,000 iyo £125,140, bracket-ka fed-ka Canada 2026 14% oo CPP2 ($74.6k ilaa $85k) iyo abatement-ka Quebec 16.5%, iyo rates-ka Stage 3 ee Australia + LITO + 2% Medicare Levy.",
+  "mob_see_result": "Waaqay",
+  "mob_take_home": "Ka qeybka ka hore:",
+  "mob_eff_tax": "Tax-ka ka hore:",
+  "lbl_annual_net": "Sanadka Net:",
+  "lbl_fed": "Federaal:",
+  "lbl_state_local": "Dawladka/Magaalada:",
+  "lbl_income_tax": "Tax-ka Aqoonsiga:",
+  "lbl_prov": "Gobolka:",
+  "lbl_effective": "ka hore",
+  "lbl_req_gross": "Gross-ka loo baahan:"
 }

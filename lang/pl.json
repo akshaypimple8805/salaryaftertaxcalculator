@@ -232,5 +232,15 @@
   "t8_r4_2": "A$18 200 wolne od podatku + LITO (do 700 $)",
   "t8_r4_3": "2,0% składka na Medicare (powyżej A$27 222)",
   "t8_r4_4": "A$95 000: A$74 080 netto (22,0% podatku)",
-  "s8_p2": "Nasz silnik uwzględnia również brytyjski pułap 60% redukcji kwoty wolnej od podatku między 100 000 a 125 140 funtów, kanadyjski 14-procentowy stawkę federalną na 2026 rok plus CPP2 (od 74 600 do 85 000 dolarów) i quebecką 16,5-procentową redukcję, oraz australijskie stawki Stage 3 + LITO + 2-procentowy Medicare Levy."
+  "s8_p2": "Nasz silnik uwzględnia również brytyjski pułap 60% redukcji kwoty wolnej od podatku między 100 000 a 125 140 funtów, kanadyjski 14-procentowy stawkę federalną na 2026 rok plus CPP2 (od 74 600 do 85 000 dolarów) i quebecką 16,5-procentową redukcję, oraz australijskie stawki Stage 3 + LITO + 2-procentowy Medicare Levy.",
+  "mob_see_result": "Zobacz wynik",
+  "mob_take_home": "Netto:",
+  "mob_eff_tax": "Skuteczny podatek:",
+  "lbl_annual_net": "Roczny dochód netto:",
+  "lbl_fed": "Federalny:",
+  "lbl_state_local": "Stan/Lokalny:",
+  "lbl_income_tax": "Podatek dochodowy:",
+  "lbl_prov": "Prow:",
+  "lbl_effective": "skuteczny",
+  "lbl_req_gross": "Wymagane brutto:"
 }
