@@ -292,14 +292,14 @@
             <div id="res-eff-rate" class="kpi-sub">23.9% 実効税率</div>
           </div>
           <div class="kpi-card">
-            <div id="kpi-fica-title" class="kpi-label">FICA（社会保険・メディケア）</div>
+            <div id="kpi-fica-title" class="kpi-label">FICA（SS＋メディケア）</div>
             <div id="res-fica-annual" class="kpi-value">$6,503</div>
             <div id="kpi-income-sub" class="kpi-sub">Federal: <strong id="res-fed-tax">$9,870</strong> | State/Local: <strong id="res-state-tax">$3,917</strong></div>
           </div>
           <div class="kpi-card">
             <div class="kpi-label">時給換算手取り</div>
             <div id="res-net-hourly" class="kpi-value">$31.11/hr</div>
-            <div class="kpi-sub">Based on 2,080 hrs/yr</div>
+            <div class="kpi-sub">年間2,080時間に基づく</div>
           </div>
         </div>
 
@@ -340,12 +340,12 @@
               </tr>
             </thead>
             <tbody id="freq-table-body">
-              <tr><td>Annual</td><td class="num">$85,000.00</td><td class="num">$20,289.20</td><td class="num">$64,710.80</td></tr>
-              <tr><td>Monthly</td><td class="num">$7,083.33</td><td class="num">$1,690.77</td><td class="num">$5,392.57</td></tr>
-              <tr><td>Semi-Monthly</td><td class="num">$3,541.67</td><td class="num">$845.38</td><td class="num">$2,696.28</td></tr>
-              <tr class="row-highlight"><td>Bi-Weekly</td><td class="num">$3,269.23</td><td class="num">$780.35</td><td class="num">$2,488.88</td></tr>
-              <tr><td>Weekly</td><td class="num">$1,634.62</td><td class="num">$390.18</td><td class="num">$1,244.44</td></tr>
-              <tr><td>Hourly</td><td class="num">$40.87</td><td class="num">$9.75</td><td class="num">$31.11</td></tr>
+              <tr><td>年払い</td><td class="num">$85,000.00</td><td class="num">$20,289.20</td><td class="num">$64,710.80</td></tr>
+              <tr><td>月払い</td><td class="num">$7,083.33</td><td class="num">$1,690.77</td><td class="num">$5,392.57</td></tr>
+              <tr><td>半月払い</td><td class="num">$3,541.67</td><td class="num">$845.38</td><td class="num">$2,696.28</td></tr>
+              <tr class="row-highlight"><td>2週間ごと</td><td class="num">$3,269.23</td><td class="num">$780.35</td><td class="num">$2,488.88</td></tr>
+              <tr><td>週払い</td><td class="num">$1,634.62</td><td class="num">$390.18</td><td class="num">$1,244.44</td></tr>
+              <tr><td>時給</td><td class="num">$40.87</td><td class="num">$9.75</td><td class="num">$31.11</td></tr>
             </tbody>
           </table>
         </div>
@@ -359,17 +359,17 @@
               </tr>
             </thead>
             <tbody id="worksheet-body">
-              <tr><td>Gross Annual Salary</td><td class="num">$85,000.00</td></tr>
-              <tr><td>Adjusted Gross Income (AGI)</td><td class="num">$85,000.00</td></tr>
-              <tr><td>2026 Standard Deduction (SINGLE)</td><td class="num">-$16,100.00</td></tr>
-              <tr><td>Federal Taxable Income</td><td class="num">$68,900.00</td></tr>
-              <tr><td>Federal Income Tax (10% - 37%)</td><td class="num">-$9,870.00</td></tr>
-              <tr><td>Social Security (6.2% up to $184,500)</td><td class="num">-$5,270.00</td></tr>
-              <tr><td>Medicare (1.45% + 0.9% Addl)</td><td class="num">-$1,232.50</td></tr>
-              <tr><td>State Income Tax (CA)</td><td class="num">-$3,916.70</td></tr>
-              <tr><td>Total Taxes &amp; Statutory Payroll</td><td class="num">-$20,289.20</td></tr>
-              <tr><td>Effective Tax Rate</td><td class="num">23.9%</td></tr>
-              <tr class="row-highlight"><td>Net Annual Take-Home Pay</td><td class="num">$64,710.80</td></tr>
+              <tr><td>総年収</td><td class="num">$85,000.00</td></tr>
+              <tr><td>調整後総所得（AGI）</td><td class="num">$85,000.00</td></tr>
+              <tr><td>2026年標準控除（単身）</td><td class="num">-$16,100.00</td></tr>
+              <tr><td>連邦課税所得</td><td class="num">$68,900.00</td></tr>
+              <tr><td>連邦所得税（10％～37％）</td><td class="num">-$9,870.00</td></tr>
+              <tr><td>社会保障税（6.2％、上限184,500ドルまで）</td><td class="num">-$5,270.00</td></tr>
+              <tr><td>メディケア税（1.45％＋0.9％追加）</td><td class="num">-$1,232.50</td></tr>
+              <tr><td>州所得税（カリフォルニア州）</td><td class="num">-$3,916.70</td></tr>
+              <tr><td>総税金および法定給与控除</td><td class="num">-$20,289.20</td></tr>
+              <tr><td>実効税率</td><td class="num">23.9%</td></tr>
+              <tr class="row-highlight"><td>手取り年収</td><td class="num">$64,710.80</td></tr>
             </tbody>
           </table>
         </div>
@@ -397,161 +397,149 @@
     </section>
 
     <section class="section-card">
-      <p><strong>Author &amp; Verification:</strong> Akshay Pimpleによって構築および検証。IRS Publication 15-T、Notice 2025-67、Rev. Proc. 2025-32、HMRC 2026/27 PAYE税率、CRA 2026年給与テーブル、ATO 2026-27スケジュールに基づく。 Explore our <a href="/about/">About &amp; Formula Methodology</a> page or switch directly to <a href="/hourly-to-salary-calculator/">Hourly to Salary</a>, <a href="/bonus-tax-calculator/">Bonus Tax Calculator</a>, and <a href="/overtime-paycheck-calculator/">Overtime Paycheck Calculator</a>.</p>
+      <p><strong>作成者と検証:</strong> Akshay Pimpleによって構築および検証。IRS Publication 15-T、Notice 2025-67、Rev. Proc. 2025-32、HMRC 2026/27 PAYE税率、CRA 2026年給与テーブル、ATO 2026-27スケジュールに基づく。 当サイトを探索 <a href="/about/">概要と計算方法</a> ページまたは専用計算機を開いてください: <a href="/hourly-to-salary-calculator/">時給から年収へ</a>, <a href="/bonus-tax-calculator/">ボーナス税金</a>, <a href="/overtime-paycheck-calculator/">残業代</a>.</p>
     </section>
 
     <article id="tax-guide" class="section-card">
-      <h2>2026年税引後給与・給与明細完全ガイド（税率区分、401k、ボーナス、グローバルPAYE）</h2>
-      <p>Understanding how gross compensation turns into a net paycheck means separating mandatory payroll taxes from progressive federal, state, and city income taxes, then factoring in pre-tax benefit shields. Many free paycheck calculators rely on outdated Form W-4 allowances, omit 401(k) and HSA deductions, blur outputs behind email gates, or skip hourly, bonus, and international PAYE rules. Every schedule and worked example below matches verified 2026 to 2027 statutory parameters.</p>
+      <h2>2026年の税引き後給与の計算方法（連邦、FICA、州、英国／カナダ／オーストラリア）</h2>
+      <p>総報酬が手取り給与に変わる仕組みを理解するには、義務付けられた給与税を連邦・州・市の累進所得税から分離し、税前福利厚生の控除を考慮する必要があります。以下のすべてのスケジュールと計算例は、2026年から2027年の検証済み法定パラメータに基づいています。</p>
 
       <h2>年収5万ドル、7.5万ドル、10万ドル、15万ドルの手取額はいくらか？</h2>
-      <p>For a Single W-2 employee in a zero-income-tax state (such as Texas, Florida, or Washington) claiming the 2026 standard deduction ($16,100) with zero 401(k) or HSA contributions, annual take-home pay equals <strong>$42,355</strong> on a $50,000 salary (15.3% effective tax), <strong>$61,593</strong> on $75,000 (17.9%), <strong>$79,180</strong> on $100,000 (20.8%), and <strong>$113,791</strong> on $150,000 (24.1%). Living in California or New York City reduces net take-home pay by 4% to 9% depending on your marginal tier.</p>
+      <p>州所得税がゼロの州（テキサス州、フロリダ州、ワシントン州）に住む単身のW-2従業員が、2026年標準控除（16,100ドル）を申告し、401(k)やHSAへの拠出をゼロとした場合、年収50,000ドルの手取り年収は42,355ドル（税率15.3%）、75,000ドルの場合は61,593ドル（17.9%）、100,000ドルの場合は79,180ドル（20.8%）、150,000ドルの場合は113,791ドル（24.1%）となります。</p>
 
       <div class="eave-grid">
-        <div class="eave-box">
-          <h3>$50,000 Gross Salary (0% State)</h3>
-          <p>FICA takes $3,825 (7.65%) and federal income tax takes $3,820 after the $16,100 standard deduction, leaving <strong>$42,355 net</strong> ($3,529.58/mo or $1,629.04 bi-weekly). Only $21,500 sits above the 10% tier into the 12% federal bracket, keeping your effective rate at 15.3%.</p>
-        </div>
-        <div class="eave-box">
-          <h3>$75,000 Gross Salary (0% State)</h3>
-          <p>FICA totals $5,737.50 and federal income tax reaches $7,670 across the 10%, 12%, and 22% brackets ($58,900 taxable income). Net pay lands at <strong>$61,592.50/yr</strong> ($2,368.94 per bi-weekly deposit, or $29.61 net hourly across 2,080 hours).</p>
-        </div>
-        <div class="eave-box">
-          <h3>$100,000 Gross Salary (0% State)</h3>
-          <p>FICA equals $7,650 and federal income tax reaches $13,170 on $83,900 taxable income, yielding <strong>$79,180 take-home</strong> ($3,045.38 bi-weekly). Contributing $10,000 to a traditional 401(k) shields income directly from the 22% federal tier and saves $2,200 in federal tax.</p>
-        </div>
-        <div class="eave-box">
-          <h3>$150,000 Gross Salary (0% State)</h3>
-          <p>FICA equals $11,475 and federal tax totals $24,734, leaving <strong>$113,791 net</strong> ($4,376.58 bi-weekly). Because Social Security 6.2% caps at $184,500 ($11,439 maximum employee tax), every dollar above $184,500 keeps an extra 6.2 cents compared to mid-income tiers.</p>
-        </div>
+        <div class="eave-box"><h3>年収50,000ドル（州税0%）</h3><p>FICAが3,825ドル（7.65%）を控除し、標準控除16,100ドル後の連邦所得税が3,820ドル。手取りは42,355ドル（月額3,529.58ドルまたは2週間ごとに1,629.04ドル）。</p></div>
+        <div class="eave-box"><h3>年収75,000ドル（州税0%）</h3><p>FICA合計5,737.50ドル、連邦所得税は10%、12%、22%の区分で7,670ドル（課税所得58,900ドル）。手取りは年額61,592.50ドル（2週間ごと2,368.94ドル）。</p></div>
+        <div class="eave-box"><h3>年収100,000ドル（州税0%）</h3><p>FICAが7,650ドル、連邦所得税が課税所得83,900ドルに対して13,170ドル。手取り79,180ドル（2週間ごと3,045.38ドル）。追加で伝統的401(k)10,000ドルを拠出すると連邦税が2,200ドル節約。</p></div>
+        <div class="eave-box"><h3>年収150,000ドル（州税0%）</h3><p>FICAが11,475ドル、連邦税合計24,734ドル。手取り113,791ドル（2週間ごと4,376.58ドル）。184,500ドルを超えると、残りの年間については6.2%の社会保障税が停止。</p></div>
       </div>
 
       <h2>2026年米国連邦所得税税率区分、標準控除、FICA賃金上限</h2>
-      <p>The US federal income tax uses progressive marginal brackets rather than a flat rate applied to your entire paycheck. First, the 2026 standard deduction ($16,100 Single or Married Filing Separately, $32,200 Married Filing Jointly, $24,150 Head of Household) shields baseline earnings at 0% federal income tax. Only remaining taxable income enters the seven statutory tiers from 10% up to 37%, meaning earning one extra dollar that crosses a bracket line only taxes that single dollar at the higher percentage.</p>
+      <p>米国連邦所得税は、2026年標準控除額（単身者1万6100ドル、夫婦共同申告3万2200ドル、世帯主2万4150ドル）を上回る累進的階層税率が適用されます。各階層内の所得のみがその税率で課税されます。</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>2026 Federal Rate</th>
-              <th>Single ($16,100 Std Ded)</th>
-              <th>Married Filing Jointly ($32,200)</th>
-              <th>Head of Household ($24,150)</th>
+              <th>2026年連邦税率</th>
+              <th>独身（標準控除16,100ドル）</th>
+              <th>married filing jointly（ married filing jointly 32,200ドル）</th>
+              <th>世帯主（24,150ドル）</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>10%</strong></td><td>$0 to $12,400</td><td>$0 to $24,800</td><td>$0 to $17,700</td></tr>
-            <tr><td><strong>12%</strong></td><td>$12,401 to $50,400</td><td>$24,801 to $100,800</td><td>$17,701 to $67,450</td></tr>
-            <tr><td><strong>22%</strong></td><td>$50,401 to $105,700</td><td>$100,801 to $211,400</td><td>$67,451 to $105,700</td></tr>
-            <tr><td><strong>24%</strong></td><td>$105,701 to $201,775</td><td>$211,401 to $403,550</td><td>$105,701 to $201,750</td></tr>
-            <tr><td><strong>32%</strong></td><td>$201,776 to $256,225</td><td>$403,551 to $512,450</td><td>$201,751 to $256,200</td></tr>
-            <tr><td><strong>35%</strong></td><td>$256,226 to $640,600</td><td>$512,451 to $768,700</td><td>$256,201 to $640,600</td></tr>
-            <tr><td><strong>37%</strong></td><td>Over $640,600</td><td>Over $768,700</td><td>Over $640,600</td></tr>
+            <tr><td><strong>10%</strong></td><td>$0 - $12,400</td><td>$0 - $24,800</td><td>$0 - $17,700</td></tr>
+            <tr><td><strong>12%</strong></td><td>$12,401 - $50,400</td><td>$24,801 - $100,800</td><td>$17,701 - $67,450</td></tr>
+            <tr><td><strong>22%</strong></td><td>$50,401 - $105,700</td><td>$100,801 - $211,400</td><td>$67,451 - $105,700</td></tr>
+            <tr><td><strong>24%</strong></td><td>$105,701 - $201,775</td><td>$211,401 - $403,550</td><td>$105,701 - $201,750</td></tr>
+            <tr><td><strong>32%</strong></td><td>$201,776 - $256,225</td><td>$403,551 - $512,450</td><td>$201,751 - $256,200</td></tr>
+            <tr><td><strong>35%</strong></td><td>$256,226 - $640,600</td><td>$512,451 - $768,700</td><td>$256,201 - $640,600</td></tr>
+            <tr><td><strong>37%</strong></td><td>640,600ドルを超過</td><td>768,700ドルを超過</td><td>640,600ドルを超過</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h3>2026 FICA Payroll Taxes: Social Security ($184,500 Wage Cap) &amp; Medicare</h3>
+      <h3>2026年 FICA 給与税：社会保障（184,500ドル賃金上限）&amp; メディケア</h3>
       <div class="formula-box">
-        <strong>FICA Taxable Wages:</strong> <code>Gross Pay - Section 125 Health/Dental/Vision - Payroll HSA</code><br>
-        <strong>Social Security (6.2%):</strong> <code>min(FICA Wages, $184,500) * 0.062</code> (Max employee tax: <strong>$11,439</strong>)<br>
-        <strong>Medicare (1.45% + 0.9%):</strong> <code>(FICA Wages * 0.0145) + 0.009 * max(0, FICA Wages - $200k/$250k/$125k)</code>
+        <code>FICA課税賃金：総支給額 - セクション125 健康/歯科/視力 - 給与天引きHSA</code><br>
+        <code>社会保障税（6.2％）：min(FICA賃金、184,500ドル）× 0.062（従業員税の上限：11,439ドル）</code><br>
+        <code>メディケア税（1.45％＋0.9％）：（FICA賃金 × 0.0145）＋ 0.009 × max(0、FICA賃金 - 20万ドル/25万ドル/12万5,000ドル)</code>
       </div>
-      <p>Unlike federal income tax, FICA payroll taxes apply from the very first dollar of taxable wages with no standard deduction. Employers match your 6.2% Social Security and 1.45% Medicare taxes dollar for dollar behind the scenes. Once your year-to-date gross wages (less Section 125 health and HSA deductions) pass <strong>$184,500</strong> in 2026, the 6.2% Social Security withholding stops for the rest of the calendar year, though the 1.45% Medicare tax continues and an extra 0.9% Additional Medicare surtax begins above $200,000 (Single/HoH), $250,000 (MFJ), or $125,000 (MFS).</p>
-      <p>Note on modern Form W-4 withholding: since 2020 the IRS eliminated personal withholding allowances in favor of dollar-based credits, extra withholding (Line 4c), and a Multiple Jobs checkbox (Step 2c). When both spouses work or you hold two concurrent jobs, checking Step 2c or adding extra per-paycheck withholding prevents an unexpected tax balance in April because each payroll system otherwise assumes it is your sole household income.</p>
+      <p>FICA給与税は標準控除なしで1ドルから適用されます。雇用主は裏であなたの6.2%社会保障税と1.45%医療保険税を負担します。年累計FICA給与が18万4500ドルを超えると、社会保障税の天引きは停止されますが、1.45%の医療保険税は継続され、20万ドル（単身者）または25万ドル（夫婦共同申告）を超えた部分については0.9%の追加医療保険税が適用されます。</p>
+      <p>最新のW-4様式では、2つの仕事を同時に持つ場合や共働き夫婦はステップ2cをチェックするか、4c行で追加源泉徴収を追加し、4月の支払い時に給与システムが源泉不足にならないようにする必要があります。</p>
 
       <h2>支払頻度が各給与明細に与える影響（週払い vs 2週ごと vs 半月ごと）</h2>
-      <p>Your payroll frequency controls cash flow timing on each payday without changing your annual IRS tax liability by a single dollar. A <strong>bi-weekly</strong> payroll issues 26 paychecks per year (every 14 days), whereas a <strong>semi-monthly</strong> schedule issues 24 paychecks per year (twice per month, usually on the 1st and 15th). Consequently, each bi-weekly deposit is roughly 7.69% smaller than a semi-monthly deposit, while two calendar months each year deliver a third bonus payday.</p>
+      <p>支払頻度は現金フローのタイミングを制御し、年間の総税額は変わりません。2週間ごとの給与は年間26回の支払い、半月ごとの給与は年間24回（月2回）の支払いとなります。</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Pay Frequency (Divisor)</th>
-              <th>$50k Net (0% State)</th>
-              <th>$75k Net (0% State)</th>
-              <th>$100k Net (0% State)</th>
-              <th>$150k Net (0% State)</th>
+              <th>支払頻度（除数）</th>
+              <th>5万ドル 手取り（州税0％）</th>
+              <th>7.5万ドル 手取り（州税0％）</th>
+              <th>10万ドル 手取り（州税0％）</th>
+              <th>15万ドル 手取り（州税0％）</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Annual (1)</strong></td><td>$42,355.00</td><td>$61,592.50</td><td>$79,180.00</td><td>$113,791.00</td></tr>
-            <tr><td><strong>Monthly (12)</strong></td><td>$3,529.58</td><td>$5,132.71</td><td>$6,598.33</td><td>$9,482.58</td></tr>
-            <tr><td><strong>Semi-Monthly (24)</strong></td><td>$1,764.79</td><td>$2,566.35</td><td>$3,299.17</td><td>$4,741.29</td></tr>
-            <tr><td><strong>Bi-Weekly (26)</strong></td><td>$1,629.04</td><td>$2,368.94</td><td>$3,045.38</td><td>$4,376.58</td></tr>
-            <tr><td><strong>Weekly (52)</strong></td><td>$814.52</td><td>$1,184.47</td><td>$1,522.69</td><td>$2,188.29</td></tr>
-            <tr><td><strong>Net Hourly (2,080h)</strong></td><td>$20.36/hr</td><td>$29.61/hr</td><td>$38.07/hr</td><td>$54.71/hr</td></tr>
+            <tr><td><strong>年払い（1）</strong></td><td>$42,355.00</td><td>$61,592.50</td><td>$79,180.00</td><td>$113,791.00</td></tr>
+            <tr><td><strong>月払い（12）</strong></td><td>$3,529.58</td><td>$5,132.71</td><td>$6,598.33</td><td>$9,482.58</td></tr>
+            <tr><td><strong>半月払い（24）</strong></td><td>$1,764.79</td><td>$2,566.35</td><td>$3,299.17</td><td>$4,741.29</td></tr>
+            <tr><td><strong>2週間ごと（26）</strong></td><td>$1,629.04</td><td>$2,368.94</td><td>$3,045.38</td><td>$4,376.58</td></tr>
+            <tr><td><strong>週払い（52）</strong></td><td>$814.52</td><td>$1,184.47</td><td>$1,522.69</td><td>$2,188.29</td></tr>
+            <tr><td><strong>時間あたり手取り（2,080時間）</strong></td><td>$20.36/hr</td><td>$29.61/hr</td><td>$38.07/hr</td><td>$54.71/hr</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Notice why budgeting off two bi-weekly paychecks per month feels tighter at first: 24 bi-weekly checks cover only 92.31% of your annual net income, leaving the remaining 7.69% concentrated in the two three-paycheck months. Many salaried workers also watch their net paycheck dip slightly in 53-payday leap-year payroll cycles when 53 weekly or 27 bi-weekly Fridays fall inside a single calendar year, because payroll divides annual salary across 27 checks or withholds slightly differently per check.</p>
+      <p>2回の2週間ごとの支払いは年間手取りの92.31％をカバーし、3回支払いの月が2回あることで残りの7.69％が支払われます。稀に53週または27回の支払日がある暦年では、年間給与が1回多い支払いに分割されます。</p>
 
       <h2>401(k)、HSA、健康保険：税前 vs ロス給与節約の実例</h2>
-      <p>Pre-tax retirement and healthcare benefits cut your paycheck tax bill immediately, though IRS rules treat <strong>401(k)</strong> contributions differently from <strong>HSA</strong> and <strong>Section 125 medical</strong> premiums. Under IRS Notice 2025-67 for 2026, the employee 401(k), 403(b), and 457(b) limit is <strong>$24,500</strong> (plus an $8,000 catch-up at age 50+ or $11,250 super catch-up for ages 60 to 63; workers whose prior-year FICA wages exceeded $150,000 must route catch-ups to Roth). Under Rev. Proc. 2025-19, 2026 HSA caps sit at <strong>$4,400</strong> Individual and <strong>$8,750</strong> Family (+$1,000 age 55+).</p>
+      <p>税前福利厚生は課税対象となる給与を即座に減らします。2026年の従業員の401(k)/403(b)/457(b)上限は24,500ドル（50歳以上は＋8,000ドル、60歳から63歳は＋11,250ドル）、HSAの上限は個人4,400ドル、家族8,750ドルです。</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Worked Example ($100,000 Salary, Single, 0% State)</th>
-              <th>No Pre-Tax Deductions</th>
+              <th>計算例（年収10万ドル、単身、州税0％）</th>
+              <th>税前控除なし</th>
               <th>$10,000 Trad 401(k) + $4,400 HSA</th>
-              <th>Paycheck Impact &amp; Tax Mechanism</th>
+              <th>給与明細への影響と税金の仕組み</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Gross Annual Salary</strong></td><td>$100,000.00</td><td>$100,000.00</td><td>Identical base employment offer</td></tr>
-            <tr><td><strong>FICA Taxable Wages</strong></td><td>$100,000.00</td><td>$95,600.00</td><td>Payroll HSA skips 7.65% FICA; 401(k) still pays FICA</td></tr>
-            <tr><td><strong>Social Security + Medicare (7.65%)</strong></td><td>-$7,650.00</td><td>-$7,313.40</td><td><strong>$336.60 FICA saved</strong> via Section 125 HSA</td></tr>
-            <tr><td><strong>Federal Taxable Income (After $16,100 Std Ded)</strong></td><td>$83,900.00</td><td>$69,500.00</td><td>$14,400 shielded at the 22% marginal bracket</td></tr>
-            <tr><td><strong>Federal Income Tax</strong></td><td>-$13,170.00</td><td>-$10,002.00</td><td><strong>$3,168.00 Federal tax saved</strong></td></tr>
-            <tr><td><strong>Spendable Cash + Invested Wealth</strong></td><td>$79,180.00 cash</td><td>$68,284.60 cash + $14,400 invested</td><td>Total retained wealth jumps by <strong>+$3,504.60/yr</strong></td></tr>
+            <tr><td><strong>年間総給与</strong></td><td>$100,000.00</td><td>$100,000.00</td><td>同一の基本雇用オファー</td></tr>
+            <tr><td><strong>FICA課税賃金</strong></td><td>$100,000.00</td><td>$95,600.00</td><td>給与天引きHSAは7.65%のFICAをスキップ；401(k)は依然としてFICAを支払う</td></tr>
+            <tr><td><strong>Social Security + Medicare (7.65%)</strong></td><td>-$7,650.00</td><td>-$7,313.40</td><td>Section 125 HSA経由で336.60ドルのFICAを節約</td></tr>
+            <tr><td><strong>連邦課税所得（標準控除16,100ドル後）</strong></td><td>$83,900.00</td><td>$69,500.00</td><td>22%の限界税率帯で14,400ドルを遮蔽</td></tr>
+            <tr><td><strong>連邦所得税</strong></td><td>-$13,170.00</td><td>-$10,002.00</td><td>3,168.00ドルの連邦税を節約</td></tr>
+            <tr><td><strong>使える現金＋投資資産</strong></td><td>$79,180.00</td><td>$68,284.60 + $14,400</td><td>保有資産の合計が年間+3,504.60ドル増加</td></tr>
           </tbody>
         </table>
       </div>
-      <p>The math highlights why payroll-deducted Section 125 health premiums and HSAs deliver triple tax efficiency: contributing $14,400 across your 401(k) and HSA lowers spendable checking-account cash by only <strong>$10,895.40</strong> because federal and FICA tax savings fund the other <strong>$3,504.60</strong>. Choosing a <strong>Roth 401(k)</strong> instead deducts contributions after taxes, so immediate net pay drops dollar-for-dollar while qualified retirement growth and withdrawals remain tax-free.</p>
+      <p>401(k)とHSAに14,400ドルを拠出すると、税金の節約分が3,504.60ドルを賄うため、使える現金は10,895.40ドルしか減少しません。Roth 401(k)は、今日の税引き後のドルを拠出し、将来の適格な成長を非課税にします。</p>
 
       <h2>州所得税、非課税州、および地域市の源泉徴収（ニューヨーク市とフィラデルフィア）</h2>
-      <p>State and local municipal income taxes create major take-home differences between remote workers earning the exact same salary. Nine US states impose <strong>0%</strong> income tax on W-2 wages in 2026: Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington, and Wyoming. Meanwhile, states with progressive schedules or high flat rates noticeably trim net pay: on an $85,000 Single salary with no 401(k), take-home pay equals <strong>$68,833</strong> in Texas (0% state), <strong>$65,421</strong> in Illinois (4.95% flat after $2,850 exemption), <strong>$64,711</strong> in California ($3,917 state tax), and <strong>$61,445</strong> inside New York City once NY State ($4,089) and NYC local tax ($3,298) combine.</p>
+      <p>州および市の賃金税は手取り額に大きな差を生みます。W-2給与に対して所得税0%の州は9州あります（AK、FL、NV、NH、SD、TN、TX、WA、WY）。年収85,000ドル（単身）の場合、手取り額はTXで68,833ドル、CAで64,711ドル、NYCで61,445ドルです。</p>
       <ul>
-        <li><strong>Local City Wage Taxes:</strong> Living in <strong>New York City</strong> adds ~3.88% city income tax on top of New York State withholding, while <strong>Philadelphia</strong> levies a flat 3.75% city wage tax on residents (and 3.44% on non-residents working in the city). Select NYC, Philadelphia, or Custom City Rate inside our calculator to model municipal payroll taxes accurately.</li>
-        <li><strong>State Pre-Tax Exceptions (CA, NJ, PA):</strong> California and New Jersey do not recognize HSA tax exclusions at the state level, and Pennsylvania and New Jersey still charge state income tax on traditional 401(k) employee deferrals. Our calculation engine enforces those state-specific rules automatically and flags them inside your paycheck worksheet.</li>
+        <li><strong>地方市賃金税：</strong> ニューヨーク市はニューヨーク州税に加えて約3.88%の市税を加算し、フィラデルフィアは居住者に3.75%（非居住者は3.44%）を課します。ツールでニューヨーク市、フィラデルフィア、またはカスタム市税率を選択してください。</li>
+        <li><strong>州の税前例外（CA、NJ、PA）：</strong> カリフォルニア州とニュージャージー州は州レベルでHSA拠出を免除せず、ペンシルベニア州とニュージャージー州は依然として従来型401(k)拠出に課税します。エンジンはこれらの例外を自動的に適用します。</li>
       </ul>
 
       <h2>時給から年収への換算、ボーナス源泉徴収、時間外手当の給与明細ルール（2026年）</h2>
-      <p>Hourly shift workers, salaried staff receiving annual bonuses, and non-exempt employees working overtime each run into payroll withholding quirks that confuse standard salary calculators. Using our focused split tools keeps those rules crystal clear:</p>
+      <p>時間単位のシフト、ボーナス、残業は、専用の分割計算機で簡単にテストできる独自の源泉徴収ルールに従います：</p>
       <ul>
-        <li><strong>Hourly to Salary Math &amp; Unpaid PTO:</strong> Multiply hourly rate by scheduled weekly hours and paid weeks per year (<code>$30 * 40 * 52 = $62,400</code> gross, yielding $52,318.40 net or $2,012.25 bi-weekly in a zero-tax state). Hourly contractors who take two unpaid weeks off work 50 paid weeks ($60,000 gross), lowering both gross annual pay and effective tax rate. Check any shift schedule inside our <a href="/hourly-to-salary-calculator/">Hourly to Salary Calculator</a>.</li>
-        <li><strong>Bonus Withholding (22% Flat vs. Aggregate):</strong> Bonuses count as ordinary W-2 Box 1 income at year-end, never a special penalty tax. Upfront, however, employers either withhold a flat <strong>22%</strong> federal supplemental rate (37% over $1M) or aggregate the bonus into a regular paycheck, which makes payroll software temporarily annualize the spike into the 32% or 35% withholding bracket. Compare both methods and see your exact April refund delta in our <a href="/bonus-tax-calculator/">Bonus Tax Calculator</a>.</li>
-        <li><strong>1.5x / 2.0x Overtime &amp; 2026 OBBB Deduction:</strong> Under federal FLSA rules, non-exempt hours past 40 in a workweek pay at least 1.5x regular rate (plus 2.0x double-time in California past 12 daily hours or 8 hours on a 7th consecutive workday). Working overtime always raises net take-home pay because brackets are marginal, and qualifying workers can check the 2026 OBBB half-time overtime deduction (up to $12,500 Single / $25,000 Joint) inside our <a href="/overtime-paycheck-calculator/">Overtime Paycheck Calculator</a>.</li>
+        <li><strong>時給から年収への計算と有給休暇なしの場合:</strong> 時給に週労働時間と有給週数を乗じる（$30 × 40 × 52 = 年収$62,400、非課税州では手取り$52,318.40）。 (<a href="/hourly-to-salary-calculator/">時給から年収へ</a>)</li>
+        <li><strong>ボーナス源泉徴収（22%定率 vs 累積）:</strong> ボーナスは年末にBox 1の所得として同様に精算されるが、雇用主は前払い時に定率22%または給与スパイクの累積方式で源泉徴収する。 (<a href="/bonus-tax-calculator/">ボーナス税金</a>)</li>
+        <li><strong>1.5倍 / 2.0倍残業と2026年OBBB控除:</strong> 週40時間超の時間はFLSA規則により1.5倍以上の賃金が発生し（手取りを減らすことはない）、対象労働者は2026年OBBB残業控除を確認できる。 (<a href="/overtime-paycheck-calculator/">残業代</a>)</li>
       </ul>
 
       <h2>手取額から総額への逆算計算：目標手取額の給与交渉方法</h2>
-      <p>Job candidates often budget around a fixed monthly rent, childcare bill, or savings target first, then ask what gross annual salary they must negotiate to clear that net deposit. For example, taking home <strong>$6,000 net per month</strong> ($72,000 net per year) as a Single filer with no 401(k) requires roughly <strong>$89,794</strong> gross salary in Texas (0% state tax) versus <strong>$96,940</strong> gross salary in California, a $7,146 compensation gap driven purely by state income tax brackets.</p>
-      <p>Because progressive brackets change slope at multiple thresholds and Social Security caps at $184,500, multiplying a net target by a static ratio like <code>1.25</code> misses the mark. Switching <strong>Calculation Mode</strong> to <em>Net to Gross (Reverse Target)</em> runs a 64-step binary solver across 2026 federal, FICA, state, city, and pre-tax rules so you walk into salary negotiations knowing the exact gross offer required.</p>
+      <p>月額手取り$6,000（年収$72,000）を単身・401(k)なしで実現するには、テキサス州では約$89,794の総収入、カリフォルニア州では約$96,940の総収入が必要（州税の差による）。</p>
+      <p>税率階層と$184,500の社会保障上限が限界税率の傾斜を変えるため、計算モードを「手取りから総額」に切り替えると、必要な正確な総額オファーを算出するために64ステップの二分探索ソルバーが実行される。</p>
 
       <h2>国際手取額比較：米国 vs 英国（HMRC）、カナダ（CRA）、オーストラリア（ATO）</h2>
-      <p>Remote professionals and expats comparing compensation packages across the US, United Kingdom, Canada, and Australia face vastly different tax-free thresholds, social insurance caps, and student-loan or health levies. Selecting any country tab updates every input label, currency symbol, and statutory schedule automatically:</p>
+      <p>米国、英国、カナダ、オーストラリアの求人を比較するには、各当局の非課税控除と社会負担を照合する必要がある：</p>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Country &amp; 2026-27 Authority</th>
-              <th>Tax-Free Allowance / Std Ded</th>
-              <th>Mandatory Payroll / Social Tax</th>
-              <th>Worked Example (Single, No Extra Pre-Tax)</th>
+              <th>国と2026-27年当局</th>
+              <th>非課税控除／標準控除</th>
+              <th>強制給与税／社会保険税</th>
+              <th>計算例（単身、追加の税前控除なし）</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>United States (IRS 2026)</strong></td><td>$16,100 Std Ded (Single)</td><td>6.2% SS (up to $184,500) + 1.45% Medicare (+0.9% &gt;$200k)</td><td>$85,000 (0% state): <strong>$68,833 net (19.0% tax)</strong></td></tr>
-            <tr><td><strong>United Kingdom (HMRC 2026/27)</strong></td><td>&pound;12,570 PA (tapers &pound;100k to &pound;125,140)</td><td>Class 1 NIC: 8% (&pound;12,570 to &pound;50,270) + 2% above + Student Loans</td><td>&pound;55,000 (No Loan): <strong>&pound;42,457 net (22.8% tax)</strong></td></tr>
-            <tr><td><strong>Canada (CRA 2026, Ontario)</strong></td><td>CA$16,452 BPA (14% lowest fed tier)</td><td>CPP 5.95% ($3.5k to $74.6k) + CPP2 4% ($85k) + EI 1.63% ($68.9k)</td><td>CA$80,000 (ON): <strong>CA$60,789 net (24.0% tax)</strong></td></tr>
-            <tr><td><strong>Australia (ATO 2026-27)</strong></td><td>A$18,200 Tax-Free + LITO (up to $700)</td><td>2.0% Medicare Levy (shade-in above A$27,222)</td><td>A$95,000: <strong>A$74,080 net (22.0% tax)</strong></td></tr>
+            <tr><td><strong>米国（IRS 2026）</strong></td><td>単身者標準控除$16,100</td><td>社会保障税6.2%（$184,500まで）＋メディケア税1.45%（$200,000超は＋0.9%）</td><td>$85,000（州税0%）：手取り$68,833（税率19.0%）</td></tr>
+            <tr><td><strong>英国（HMRC 2026/27）</strong></td><td>年額£12,570（£100,000から£125,140まで段階的に減額）</td><td>第1階層国民保険料：8%（£12,570から£50,270まで）＋2%（それ以上）＋学生ローン</td><td>£55,000（ローンなし）：手取り£42,457（税率22.8％）</td></tr>
+            <tr><td><strong>カナダ（CRA 2026、オンタリオ州）</strong></td><td>CA$16,452 BPA (14% 最低連邦税率)</td><td>CPP 5.95％（$3.5kから$74.6k）＋CPP2 4％（$85k）＋EI 1.63％（$68.9k）</td><td>CA$80,000 (ON): CA$60,789 net (24.0% tax)</td></tr>
+            <tr><td><strong>オーストラリア（ATO 2026-27）</strong></td><td>A$18,200 非課税 + LITO (最高$700)</td><td>2.0% Medicare Levy (A$27,222以上で段階的に課税)</td><td>A$95,000：手取りA$74,080（税率22.0％）</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Notice key international traps modeled inside our engine: in the UK, earning between &pound;100,000 and &pound;125,140 tapers your &pound;12,570 Personal Allowance by &pound;1 for every &pound;2 over &pound;100,000, creating an effective 60% income tax band (62% with 2% Class 1 NIC) that workplace pension salary sacrifice can neatly bypass. In Canada, the federal lowest bracket dropped to 14% for 2026 while CPP2 adds 4.00% on earnings between $74,600 and $85,000, and Quebec residents receive a 16.5% federal tax abatement alongside higher provincial rates. In Australia, Stage 3 resident brackets combine with the 2% Medicare Levy and Low Income Tax Offset (up to A$700).</p>
+      <p>当社のエンジンは、英国の10万ポンドから12万5,140ポンドまでの個人控除60%テーパー罠、カナダの2026年連邦税率14%およびCPP2（7万4,600ドルから8万5,000ドル）とケベック州16.5%減免、オーストラリアの第3段階税率およびLITO、2%メディケア課徴金も反映しています。</p>
     </article>
 
     <section id="faq" class="section-card">
