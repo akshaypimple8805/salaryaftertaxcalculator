@@ -55,23 +55,48 @@
     </div>
   </header>
   <main class="container">
-    <section class="hero">
-      <div class="breadcrumb"><a href="/">Salary Calculator</a> / <span>Terms &amp; Conditions</span></div>
-    </section>
-    <section class="section-card">
-      <h1>Terms &amp; Conditions</h1>
-      <p><em>Effective Date: December 12, 2026 &bull; Last updated: December 12, 2026</em></p>
-      <p>By accessing or using <strong>SalaryAfterTaxCalculator</strong> (<code>https://salaryaftertaxcalculator.maharashtraboardsolutions.net/</code>), you agree to these Terms together with our <a href="/privacy-policy/">Privacy Policy</a> and <a href="/disclaimer/">Disclaimer</a>.</p>
+<style>
+.satc-wrap{padding-block:8px 18px}
+.satc-kicker{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--accent-soft,#eff6ff);color:var(--accent,#0f766e);border:1px solid var(--accent-border,#99f6e4);font-size:.73rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;margin-bottom:8px}
+.satc-scorecard{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0 22px}
+.satc-stat{padding:13px 14px;border-radius:12px;border:1px solid var(--border,#dce3ef);background:var(--surface-2,var(--card,#f8fafc));border-left:4px solid var(--accent,#0f766e)}
+.satc-stat strong{display:block;font-size:.94rem;color:var(--text,#0f172a);margin-bottom:2px}
+.satc-stat span{font-size:.8rem;color:var(--muted,#475569);line-height:1.4;display:block}
+.satc-2col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:18px;align-items:start;margin:14px 0 18px}
+.satc-panel{min-width:0;padding:18px;border-radius:14px;border:1px solid var(--border,#dce3ef);background:var(--surface,var(--card,#fff))}
+.satc-tbl-wrap{width:100%;overflow-x:auto;border:1px solid var(--border,#dce3ef);border-radius:12px;margin:14px 0 20px}
+.satc-tbl-wrap table{width:100%;border-collapse:collapse;font-size:.88rem;text-align:left}
+.satc-tbl-wrap th,.satc-tbl-wrap td{padding:10px 13px;border-bottom:1px solid var(--border,#dce3ef)}
+.satc-tbl-wrap thead th{background:var(--surface-2,#f1f5f9);font-weight:800;font-size:.78rem;text-transform:uppercase}
+.satc-notice{padding:14px 16px;border-radius:12px;background:var(--accent-soft,#eff6ff);border:1px solid var(--accent-border,#bfdbfe);margin:14px 0}
+.satc-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0}
+.satc-form-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.satc-field{display:flex;flex-direction:column;gap:5px;margin-bottom:11px;min-width:0}
+.satc-field label{font-size:.82rem;font-weight:700;color:var(--muted,#475569)}
+.satc-field input,.satc-field select,.satc-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border-strong,var(--border,#cbd5e1));background:var(--surface,#fff);color:var(--text,#0f172a);font:inherit}
+@media(max-width:860px){.satc-scorecard{grid-template-columns:repeat(2,minmax(0,1fr))}.satc-2col,.satc-grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.satc-scorecard,.satc-form-row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="satc-wrap">
+  <div class="breadcrumb"><a href="/">Salary After Tax Calculator</a> / <span>Terms &amp; Conditions</span></div>
+  <span class="satc-kicker">Usage Agreement</span>
+  <h1>Terms &amp; Conditions</h1>
+  <p><em>Effective Date: December 13, 2026 &bull; Last updated: December 13, 2026</em></p>
+  <p>By using <strong>Salary After Tax Calculator</strong>, you agree to these Terms alongside our <a href="/privacy-policy/">Privacy Policy</a> and <a href="/disclaimer/">Disclaimer</a>.</p>
 
-      <h2>1. Acceptable Use &amp; Intellectual Property</h2>
-      <p>This website is provided for personal salary planning, job offer comparison, and educational reference. Automated scraping, cloning site HTML/CSS/JS source files for mirror sites, or commercial redistribution without written consent is prohibited.</p>
-
-      <h2>2. Limitation of Liability &amp; As-Is Warranty</h2>
-      <p>All calculators, CSV exports, and tax guides are offered strictly <strong>"as is"</strong> and <strong>"as available"</strong> without warranty of fitness for official payroll processing or tax compliance. In no event shall the maintainer be liable for payroll discrepancies, tax penalties, underwithholding, or compensation decisions made using browser estimates.</p>
-
-      <h2>3. Governing Law &amp; Remote Support</h2>
-      <p>These Terms are governed by the <strong>laws of India</strong>. Worldwide remote user support is provided via <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>.</p>
-    </section>
+  <div class="satc-grid2">
+    <div class="satc-panel">
+      <h3>Permitted Personal &amp; Offer Planning</h3>
+      <p>Use the paycheck breakdowns freely to evaluate compensation packages, job offers, and household budgets. Scraping scripts or republishing tool calculators as clone mirrors is prohibited.</p>
+    </div>
+    <div class="satc-panel">
+      <h3>No Accuracy Warranty</h3>
+      <p>All calculators run strictly <strong>"as is"</strong> and <strong>"as available"</strong>. The maintainer is not liable for tax penalties, underwithholding, budget shortfalls, or employer contract variances.</p>
+    </div>
+  </div>
+  <h2>Governing Law &amp; Remote Assistance</h2>
+  <p>These Terms are governed by the <strong>laws of India</strong>. Direct inquiries worldwide may be sent to <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>.</p>
+</div>
   </main>
   <footer class="site-footer">
     <div class="container footer-inner">

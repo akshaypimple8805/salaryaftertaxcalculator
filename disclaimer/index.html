@@ -55,20 +55,48 @@
     </div>
   </header>
   <main class="container">
-    <section class="hero">
-      <div class="breadcrumb"><a href="/">Salary Calculator</a> / <span>Disclaimer</span></div>
-    </section>
-    <section class="section-card">
-      <h1>Disclaimer</h1>
-      <p><em>Effective Date: December 12, 2026 &bull; Last updated: December 12, 2026</em></p>
-      <p><strong>SalaryAfterTaxCalculator</strong> (<code>https://salaryaftertaxcalculator.maharashtraboardsolutions.net/</code>) is provided free as an educational payroll and take-home pay estimation tool.</p>
+<style>
+.satc-wrap{padding-block:8px 18px}
+.satc-kicker{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--accent-soft,#eff6ff);color:var(--accent,#0f766e);border:1px solid var(--accent-border,#99f6e4);font-size:.73rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;margin-bottom:8px}
+.satc-scorecard{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0 22px}
+.satc-stat{padding:13px 14px;border-radius:12px;border:1px solid var(--border,#dce3ef);background:var(--surface-2,var(--card,#f8fafc));border-left:4px solid var(--accent,#0f766e)}
+.satc-stat strong{display:block;font-size:.94rem;color:var(--text,#0f172a);margin-bottom:2px}
+.satc-stat span{font-size:.8rem;color:var(--muted,#475569);line-height:1.4;display:block}
+.satc-2col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:18px;align-items:start;margin:14px 0 18px}
+.satc-panel{min-width:0;padding:18px;border-radius:14px;border:1px solid var(--border,#dce3ef);background:var(--surface,var(--card,#fff))}
+.satc-tbl-wrap{width:100%;overflow-x:auto;border:1px solid var(--border,#dce3ef);border-radius:12px;margin:14px 0 20px}
+.satc-tbl-wrap table{width:100%;border-collapse:collapse;font-size:.88rem;text-align:left}
+.satc-tbl-wrap th,.satc-tbl-wrap td{padding:10px 13px;border-bottom:1px solid var(--border,#dce3ef)}
+.satc-tbl-wrap thead th{background:var(--surface-2,#f1f5f9);font-weight:800;font-size:.78rem;text-transform:uppercase}
+.satc-notice{padding:14px 16px;border-radius:12px;background:var(--accent-soft,#eff6ff);border:1px solid var(--accent-border,#bfdbfe);margin:14px 0}
+.satc-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0}
+.satc-form-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.satc-field{display:flex;flex-direction:column;gap:5px;margin-bottom:11px;min-width:0}
+.satc-field label{font-size:.82rem;font-weight:700;color:var(--muted,#475569)}
+.satc-field input,.satc-field select,.satc-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border-strong,var(--border,#cbd5e1));background:var(--surface,#fff);color:var(--text,#0f172a);font:inherit}
+@media(max-width:860px){.satc-scorecard{grid-template-columns:repeat(2,minmax(0,1fr))}.satc-2col,.satc-grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.satc-scorecard,.satc-form-row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="satc-wrap">
+  <div class="breadcrumb"><a href="/">Salary After Tax Calculator</a> / <span>Disclaimer</span></div>
+  <span class="satc-kicker">Educational Simulation Notice</span>
+  <h1>Tax Computation Disclaimer &amp; Non-Advisory Notice</h1>
+  <p><em>Effective Date: December 13, 2026 &bull; Last updated: December 13, 2026</em></p>
+  <div class="satc-notice">
+    <strong>Not Tax, Legal, or Payroll Advice:</strong> Results produced on <strong>Salary After Tax Calculator</strong> represent generalized statutory modeling for educational planning and salary comparison only. They do not replace licensed CPA advice, official employer payroll statements, or government tax returns.
+  </div>
 
-      <h2>1. Not Certified Payroll, CPA, or Legal Tax Advice</h2>
-      <p>Outputs shown across our calculators are planning estimates only and do not constitute certified payroll processing, CPA, or legal tax advice. Actual paychecks vary based on employer W-4 adjustments, municipal school-district or occupational taxes, pre-tax commuter or FSA elections, garnishments, state disability insurance nuances, tax credits, and itemized deductions. Confirm official withholding and filings with your HR/payroll department, official tax software, or a licensed CPA or Chartered Accountant.</p>
-
-      <h2>2. Explicit Non-Affiliation Statement</h2>
-      <p>SalaryAfterTaxCalculator is an independent static web project built by Akshay Pimple and is <strong>not affiliated with, endorsed by, or sponsored by the Internal Revenue Service (IRS), HM Revenue &amp; Customs (HMRC), Canada Revenue Agency (CRA), Australian Taxation Office (ATO), ADP, SmartAsset, Gusto, Intuit TurboTax, or Google</strong>.</p>
-    </section>
+  <div class="satc-grid2">
+    <div class="satc-panel">
+      <h3>Local Surcharges &amp; Employer Benefits</h3>
+      <p>Employer health insurance premiums, pre-tax commuter benefits, garnishments, municipal payroll taxes, and multi-state reciprocity agreements differ per individual employment contract and are not automatically included unless entered manually.</p>
+    </div>
+    <div class="satc-panel">
+      <h3>Non-Affiliation Declaration</h3>
+      <p>This site is independently developed by Akshay Pimple and is <strong>not affiliated with or endorsed by the IRS, HMRC, CRA, ATO, Intuit, TurboTax, ADP, Gusto, Paychex, or Google</strong>.</p>
+    </div>
+  </div>
+</div>
   </main>
   <footer class="site-footer">
     <div class="container footer-inner">

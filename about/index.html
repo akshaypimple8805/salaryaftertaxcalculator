@@ -55,29 +55,66 @@
     </div>
   </header>
   <main class="container">
-    <section class="hero">
-      <div class="breadcrumb"><a href="/">Salary Calculator</a> / <span>About Us</span></div>
-    </section>
-    <section class="section-card">
-      <h1>About Us | SalaryAfterTaxCalculator</h1>
-      <p><em>Last updated: December 12, 2026</em></p>
-      <p><strong>SalaryAfterTaxCalculator</strong> (<code>https://salaryaftertaxcalculator.maharashtraboardsolutions.net/</code>) is built and maintained by <strong>Akshay Pimple</strong>, an independent software developer creating fast, transparent browser utilities for job seekers, salaried employees, hourly shift workers, and international professionals. Too many payroll calculators blur net results behind lead forms, rely on outdated brackets, omit 401(k) and HSA deductions, or send personal salary numbers to remote servers. This suite was engineered to deliver instant, private paycheck clarity in zero-dependency HTML, CSS, and Vanilla JavaScript.</p>
+<style>
+.satc-wrap{padding-block:8px 18px}
+.satc-kicker{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--accent-soft,#eff6ff);color:var(--accent,#0f766e);border:1px solid var(--accent-border,#99f6e4);font-size:.73rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;margin-bottom:8px}
+.satc-scorecard{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0 22px}
+.satc-stat{padding:13px 14px;border-radius:12px;border:1px solid var(--border,#dce3ef);background:var(--surface-2,var(--card,#f8fafc));border-left:4px solid var(--accent,#0f766e)}
+.satc-stat strong{display:block;font-size:.94rem;color:var(--text,#0f172a);margin-bottom:2px}
+.satc-stat span{font-size:.8rem;color:var(--muted,#475569);line-height:1.4;display:block}
+.satc-2col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:18px;align-items:start;margin:14px 0 18px}
+.satc-panel{min-width:0;padding:18px;border-radius:14px;border:1px solid var(--border,#dce3ef);background:var(--surface,var(--card,#fff))}
+.satc-tbl-wrap{width:100%;overflow-x:auto;border:1px solid var(--border,#dce3ef);border-radius:12px;margin:14px 0 20px}
+.satc-tbl-wrap table{width:100%;border-collapse:collapse;font-size:.88rem;text-align:left}
+.satc-tbl-wrap th,.satc-tbl-wrap td{padding:10px 13px;border-bottom:1px solid var(--border,#dce3ef)}
+.satc-tbl-wrap thead th{background:var(--surface-2,#f1f5f9);font-weight:800;font-size:.78rem;text-transform:uppercase}
+.satc-notice{padding:14px 16px;border-radius:12px;background:var(--accent-soft,#eff6ff);border:1px solid var(--accent-border,#bfdbfe);margin:14px 0}
+.satc-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0}
+.satc-form-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.satc-field{display:flex;flex-direction:column;gap:5px;margin-bottom:11px;min-width:0}
+.satc-field label{font-size:.82rem;font-weight:700;color:var(--muted,#475569)}
+.satc-field input,.satc-field select,.satc-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border-strong,var(--border,#cbd5e1));background:var(--surface,#fff);color:var(--text,#0f172a);font:inherit}
+@media(max-width:860px){.satc-scorecard{grid-template-columns:repeat(2,minmax(0,1fr))}.satc-2col,.satc-grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.satc-scorecard,.satc-form-row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="satc-wrap">
+  <div class="breadcrumb"><a href="/">Salary After Tax Calculator</a> / <span>About Us</span></div>
+  <span class="satc-kicker">Payroll Methodology Dossier</span>
+  <h1>How Salary After Tax Calculator Models Take-Home Pay</h1>
+  <p><em>Last updated: December 13, 2026</em></p>
+  <p><strong>Salary After Tax Calculator</strong> (<code>https://salaryaftertaxcalculator.maharashtraboardsolutions.net/</code>) was engineered by independent developer <strong>Akshay Pimple</strong> to give workers, job-offer negotiators, and expats instant paycheck breakdowns across multiple countries without forcing email signups or logging personal salary inputs on remote servers.</p>
 
-      <h2>1. Authoritative Payroll &amp; Tax Verification Methodology</h2>
-      <p>Every formula in our client-side calculation engine (<code>tax-engine.js</code>) is cross-checked against official government schedules and automated unit tests prior to release:</p>
-      <ul>
-        <li><strong>United States (IRS 2026):</strong> Modeled against IRS Publication 15-T, Notice 2025-67, and Rev. Proc. 2025-32, incorporating 2026 standard deductions ($16,100 Single / $32,200 MFJ / $24,150 HoH), seven federal brackets (10% to 37%), 6.2% Social Security up to the $184,500 wage base, 1.45% Medicare plus 0.9% Additional Medicare ($200k/$250k/$125k), $24,500 401(k) cap, $4,400/$8,750 HSA caps, Section 125 health shields, all 50 US states plus DC, NYC and Philadelphia city taxes, 22%/37% supplemental bonus withholding, and 1.5x/2.0x overtime with 2026 OBBB checks.</li>
-        <li><strong>United Kingdom (HMRC 2026/27):</strong> Models the &pound;12,570 Personal Allowance (with the &pound;1-per-&pound;2 taper between &pound;100,000 and &pound;125,140), 20%/40%/45% Income Tax bands, Employee Class 1 National Insurance (8% from &pound;12,570 to &pound;50,270 and 2% above), pension sacrifice, and Student Loan Plans 1, 2, 4, 5, and Postgraduate Loan.</li>
-        <li><strong>Canada (CRA 2026):</strong> Uses the 14%/20.5%/26%/29%/33% federal tiers, $16,452 Basic Personal Amount taper, 5.95% CPP ($3,500 to $74,600) plus 4.00% CPP2 ($74,600 to $85,000), 1.63% EI (max insurable $68,900), RRSP deductions, and all 13 provincial and territorial schedules.</li>
-        <li><strong>Australia (ATO 2026-27):</strong> Applies resident Stage 3 tax brackets (0% up to A$18,200, 15%, 30%, 37%, and 45%), Low Income Tax Offset (LITO), salary sacrifice, and the 2% Medicare Levy.</li>
-      </ul>
+  <div class="satc-scorecard">
+    <div class="satc-stat"><strong>4 Tax Regions</strong><span>US, UK, Canada &amp; Australia statutory bracket models</span></div>
+    <div class="satc-stat"><strong>Zero Server Logs</strong><span>All progressive bracket math executes locally in RAM</span></div>
+    <div class="satc-stat"><strong>6 Pay Periods</strong><span>Annual, Monthly, Bi-Weekly, Weekly, Daily &amp; Hourly</span></div>
+    <div class="satc-stat"><strong>24 to 48h SLA</strong><span>Worldwide remote support via marathijosh143@gmail.com</span></div>
+  </div>
 
-      <h2>2. Zero Server Logging &amp; Advertising Disclosure</h2>
-      <p>Every salary, hourly wage, bonus, and deduction figure you enter stays inside browser RAM and never hits a server database. The website is free without registration and may display clearly labeled Google AdSense ads to fund hosting and annual bracket maintenance. Calculation bugs or mid-year statutory updates are reviewed and patched promptly.</p>
+  <h2>Statutory Computation Pipeline (What Runs in Your Browser)</h2>
+  <div class="satc-tbl-wrap">
+    <table>
+      <thead><tr><th>Stage</th><th>Payroll Deduction Modeled</th><th>Engine Verification Source</th></tr></thead>
+      <tbody>
+        <tr><td><strong>1. Gross Pay Normalization</strong></td><td>Converts hourly wage x weekly hours, bi-weekly stubs, or monthly salaries cleanly into annualized gross base.</td><td><code>tax-engine.js</code> period multipliers</td></tr>
+        <tr><td><strong>2. Pre-Tax Shelters</strong></td><td>Subtracts traditional 401(k), HSA, or statutory pension contributions prior to applying marginal income tiers.</td><td>2026 elective deferral caps</td></tr>
+        <tr><td><strong>3. Income &amp; Payroll Levies</strong></td><td>Calculates progressive Federal/State brackets alongside FICA Social Security, Medicare, UK National Insurance, CPP/EI, and AU Medicare Levy.</td><td>Automated multi-region threshold test suite</td></tr>
+      </tbody>
+    </table>
+  </div>
 
-      <h2>3. Worldwide Remote Support</h2>
-      <p>We provide worldwide remote support for state or local tax feedback, calculation questions, and 72-language translation improvements via <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> or our <a href="/contact/">Contact Us</a> page (24 to 48 hour response SLA). Connect with Akshay Pimple via <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Portfolio</a>, <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a>, <a href="https://www.instagram.com/_akshay_pimpale/?hl=en" target="_blank" rel="noopener">Instagram</a>, or <a href="https://mr.quora.com/profile/Akshay-Pimpale-14" target="_blank" rel="noopener">Quora</a>.</p>
-    </section>
+  <div class="satc-grid2">
+    <div class="satc-panel">
+      <h3>Editorial Transparency &amp; Funding</h3>
+      <p>Statutory marginal brackets are cross-checked periodically against published tax agency schedules. Because municipal city surcharges, employer healthcare premiums, and individual tax credits vary per person, treat numbers as educational estimates alongside official payslips or a qualified CPA. The calculator stays free via clearly labeled Google AdSense ads.</p>
+    </div>
+    <div class="satc-panel">
+      <h3>Maintainer &amp; Developer Profiles</h3>
+      <p>Built and maintained by <strong>Akshay Pimple</strong> with worldwide remote support via <a href="/contact/">Contact Us</a> or <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>.</p>
+      <p style="margin-bottom:0"><a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Portfolio</a> &bull; <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a> &bull; <a href="https://www.instagram.com/_akshay_pimpale/?hl=en" target="_blank" rel="noopener">Instagram</a> &bull; <a href="https://mr.quora.com/profile/Akshay-Pimpale-14" target="_blank" rel="noopener">Quora</a></p>
+    </div>
+  </div>
+</div>
   </main>
   <footer class="site-footer">
     <div class="container footer-inner">

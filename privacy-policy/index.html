@@ -55,27 +55,60 @@
     </div>
   </header>
   <main class="container">
-    <section class="hero">
-      <div class="breadcrumb"><a href="/">Salary Calculator</a> / <span>Privacy Policy</span></div>
-    </section>
-    <section class="section-card">
-      <h1>Privacy Policy</h1>
-      <p><em>Effective Date: December 12, 2026 &bull; Last updated: December 12, 2026</em></p>
-      <p><strong>SalaryAfterTaxCalculator</strong> (<code>https://salaryaftertaxcalculator.maharashtraboardsolutions.net/</code>) respects your financial privacy. This Privacy Policy explains how local browser paycheck calculations, browser storage, and third-party advertising services work when you visit this website.</p>
+<style>
+.satc-wrap{padding-block:8px 18px}
+.satc-kicker{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--accent-soft,#eff6ff);color:var(--accent,#0f766e);border:1px solid var(--accent-border,#99f6e4);font-size:.73rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;margin-bottom:8px}
+.satc-scorecard{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0 22px}
+.satc-stat{padding:13px 14px;border-radius:12px;border:1px solid var(--border,#dce3ef);background:var(--surface-2,var(--card,#f8fafc));border-left:4px solid var(--accent,#0f766e)}
+.satc-stat strong{display:block;font-size:.94rem;color:var(--text,#0f172a);margin-bottom:2px}
+.satc-stat span{font-size:.8rem;color:var(--muted,#475569);line-height:1.4;display:block}
+.satc-2col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:18px;align-items:start;margin:14px 0 18px}
+.satc-panel{min-width:0;padding:18px;border-radius:14px;border:1px solid var(--border,#dce3ef);background:var(--surface,var(--card,#fff))}
+.satc-tbl-wrap{width:100%;overflow-x:auto;border:1px solid var(--border,#dce3ef);border-radius:12px;margin:14px 0 20px}
+.satc-tbl-wrap table{width:100%;border-collapse:collapse;font-size:.88rem;text-align:left}
+.satc-tbl-wrap th,.satc-tbl-wrap td{padding:10px 13px;border-bottom:1px solid var(--border,#dce3ef)}
+.satc-tbl-wrap thead th{background:var(--surface-2,#f1f5f9);font-weight:800;font-size:.78rem;text-transform:uppercase}
+.satc-notice{padding:14px 16px;border-radius:12px;background:var(--accent-soft,#eff6ff);border:1px solid var(--accent-border,#bfdbfe);margin:14px 0}
+.satc-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0}
+.satc-form-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.satc-field{display:flex;flex-direction:column;gap:5px;margin-bottom:11px;min-width:0}
+.satc-field label{font-size:.82rem;font-weight:700;color:var(--muted,#475569)}
+.satc-field input,.satc-field select,.satc-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border-strong,var(--border,#cbd5e1));background:var(--surface,#fff);color:var(--text,#0f172a);font:inherit}
+@media(max-width:860px){.satc-scorecard{grid-template-columns:repeat(2,minmax(0,1fr))}.satc-2col,.satc-grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.satc-scorecard,.satc-form-row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="satc-wrap">
+  <div class="breadcrumb"><a href="/">Salary After Tax Calculator</a> / <span>Privacy Policy</span></div>
+  <span class="satc-kicker">Financial Data Isolation</span>
+  <h1>Privacy Policy for Salary Calculations &amp; Visitor Preferences</h1>
+  <p><em>Effective Date: December 13, 2026 &bull; Last updated: December 13, 2026</em></p>
+  <p>Income figures, filing statuses, retirement contribution rates, and overtime inputs entered into <strong>Salary After Tax Calculator</strong> (<code>https://salaryaftertaxcalculator.maharashtraboardsolutions.net/</code>) remain private on your own screen.</p>
 
-      <h2>1. Zero Server Transmission of Salary or Payroll Figures</h2>
-      <p>Every salary, hourly wage, bonus, overtime shift, 401(k), HSA, and state selection entered into our calculators executes strictly inside your browser using local JavaScript. We do not operate user accounts or transmit, log, or store your financial inputs on any remote server. Only your Light/Dark theme selection (<code>satc_theme</code>) and convenience carry-over inputs (<code>satc_profile_v1</code>) remain locally in browser <code>localStorage</code>.</p>
+  <div class="satc-tbl-wrap">
+    <table>
+      <thead><tr><th>Data Type</th><th>Browser Behavior</th><th>Server Collection</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Gross Salary, Deductions &amp; State Choice</strong></td><td>Computed purely in JavaScript client variables</td><td>Zero financial values leave your device</td></tr>
+        <tr><td><strong>Day / Dark Theme &amp; Last Region</strong></td><td>Saved strictly inside local browser <code>localStorage</code></td><td>Not transmitted to external databases</td></tr>
+        <tr><td><strong>Advertising Delivery</strong></td><td>Google AdSense &amp; DoubleClick cookie measurement</td><td>Governed under Google Partner Sites policy</td></tr>
+      </tbody>
+    </table>
+  </div>
 
-      <h2>2. Google AdSense &amp; Partner Sites Disclosure</h2>
-      <ul>
-        <li>Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites on the internet.</li>
-        <li>Learn how Google uses data when you use our partners' sites or apps: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a>.</li>
-        <li>Users may opt out of personalized advertising anytime by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>.</li>
-      </ul>
+  <h2>Third-Party Advertising Cookies (Google AdSense)</h2>
+  <p>We partner with Google AdSense so the calculator stays free across 72 languages. Third-party vendors, including Google, use cookies to serve ads based on a visitor's prior visits to this site or other sites. You may review how Google handles partner data at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a> and opt out of personalized advertising anytime in <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>.</p>
 
-      <h2>3. GDPR, CCPA &amp; COPPA Compliance</h2>
-      <p>Under GDPR (EEA/UK) and CCPA/CPRA (California), we do not sell personal data, and visitors may request access or deletion of any direct support emails sent to <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>. Under COPPA, this financial utility is not directed to children under age 13, and we do not knowingly collect personal registration data from minors.</p>
-    </section>
+  <div class="satc-grid2">
+    <div class="satc-panel">
+      <h3>EEA / UK GDPR Rights</h3>
+      <p>We keep zero payroll accounts or databases. If you write directly to <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>, you can request access or deletion of that correspondence anytime.</p>
+    </div>
+    <div class="satc-panel">
+      <h3>CCPA / CPRA &amp; COPPA (&lt; 13)</h3>
+      <p>We do not sell personal information to third parties. Under COPPA, this financial estimator is designed for working adults and does not knowingly collect data from children under 13.</p>
+    </div>
+  </div>
+</div>
   </main>
   <footer class="site-footer">
     <div class="container footer-inner">

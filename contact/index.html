@@ -55,57 +55,72 @@
     </div>
   </header>
   <main class="container">
-    <section class="hero">
-      <div class="breadcrumb"><a href="/">Salary Calculator</a> / <span>Contact Us</span></div>
-    </section>
-    <section class="section-card">
-      <h1>Contact Us &amp; Payroll Engine Feedback</h1>
-      <p><em>Last updated: December 12, 2026</em></p>
-      <p>Spotted a state or city tax update, translation issue, or calculation bug? Email <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> directly or draft a message locally using the form below. We provide Worldwide remote support with a 24 to 48 hour response SLA. Never submit Social Security numbers, pay stubs, or confidential tax documents.</p>
+<style>
+.satc-wrap{padding-block:8px 18px}
+.satc-kicker{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--accent-soft,#eff6ff);color:var(--accent,#0f766e);border:1px solid var(--accent-border,#99f6e4);font-size:.73rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;margin-bottom:8px}
+.satc-scorecard{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0 22px}
+.satc-stat{padding:13px 14px;border-radius:12px;border:1px solid var(--border,#dce3ef);background:var(--surface-2,var(--card,#f8fafc));border-left:4px solid var(--accent,#0f766e)}
+.satc-stat strong{display:block;font-size:.94rem;color:var(--text,#0f172a);margin-bottom:2px}
+.satc-stat span{font-size:.8rem;color:var(--muted,#475569);line-height:1.4;display:block}
+.satc-2col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:18px;align-items:start;margin:14px 0 18px}
+.satc-panel{min-width:0;padding:18px;border-radius:14px;border:1px solid var(--border,#dce3ef);background:var(--surface,var(--card,#fff))}
+.satc-tbl-wrap{width:100%;overflow-x:auto;border:1px solid var(--border,#dce3ef);border-radius:12px;margin:14px 0 20px}
+.satc-tbl-wrap table{width:100%;border-collapse:collapse;font-size:.88rem;text-align:left}
+.satc-tbl-wrap th,.satc-tbl-wrap td{padding:10px 13px;border-bottom:1px solid var(--border,#dce3ef)}
+.satc-tbl-wrap thead th{background:var(--surface-2,#f1f5f9);font-weight:800;font-size:.78rem;text-transform:uppercase}
+.satc-notice{padding:14px 16px;border-radius:12px;background:var(--accent-soft,#eff6ff);border:1px solid var(--accent-border,#bfdbfe);margin:14px 0}
+.satc-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0}
+.satc-form-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.satc-field{display:flex;flex-direction:column;gap:5px;margin-bottom:11px;min-width:0}
+.satc-field label{font-size:.82rem;font-weight:700;color:var(--muted,#475569)}
+.satc-field input,.satc-field select,.satc-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border-strong,var(--border,#cbd5e1));background:var(--surface,#fff);color:var(--text,#0f172a);font:inherit}
+@media(max-width:860px){.satc-scorecard{grid-template-columns:repeat(2,minmax(0,1fr))}.satc-2col,.satc-grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.satc-scorecard,.satc-form-row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="satc-wrap">
+  <div class="breadcrumb"><a href="/">Salary After Tax Calculator</a> / <span>Contact Us</span></div>
+  <span class="satc-kicker">Tax Table &amp; Bug Desk</span>
+  <h1>Report a Bracket Update or Payroll Formula Question</h1>
+  <p><em>Last updated: December 13, 2026</em></p>
+  <p>Noticed a 2026 state income-tax rate adjustment, provincial bracket change, or translation nuance? Review the quick guidance on the left or compose your inquiry on the right.</p>
 
+  <div class="satc-2col">
+    <aside class="satc-panel">
+      <h3>Helpful Reference Before Reporting</h3>
+      <p><strong>Standard vs Custom Pre-Tax:</strong> Check whether 401(k), pension, or student loan toggles are active before comparing net pay.</p>
+      <p><strong>Bi-Weekly vs Semi-Monthly:</strong> Bi-weekly uses 26 paychecks per year, whereas semi-monthly divides net pay by 24.</p>
+      <p><strong>Strict PII Rule:</strong> Never include W-2 forms, tax returns, SSNs, or National Insurance numbers in messages.</p>
+      <hr style="border:none;border-top:1px solid var(--border,#dce3ef);margin:14px 0">
+      <p><strong>Support Email:</strong> <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a><br><strong>Coverage:</strong> Worldwide remote (24 to 48 hour response SLA)</p>
+      <p style="margin-bottom:0"><a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Portfolio</a> &bull; <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a></p>
+    </aside>
+
+    <div class="satc-panel">
+      <h3>Draft Payroll Feedback Locally</h3>
       <form id="contact-form">
-        <div class="field">
-          <label for="cf-name">Your Name</label>
-          <input id="cf-name" type="text" required placeholder="Enter your name">
+        <div class="satc-form-row">
+          <div class="satc-field"><label for="cf-name">Name</label><input id="cf-name" type="text" required placeholder="Your name"></div>
+          <div class="satc-field"><label for="cf-email">Email</label><input id="cf-email" type="email" required placeholder="you@example.com"></div>
         </div>
-        <div class="field">
-          <label for="cf-email">Your Email</label>
-          <input id="cf-email" type="email" required placeholder="you@example.com">
-        </div>
-        <div class="field">
-          <label for="cf-topic">Topic</label>
+        <div class="satc-field">
+          <label for="cf-topic">Region or Inquiry Type</label>
           <select id="cf-topic">
-            <option value="Salary Tax Bracket or Formula Question">Salary Tax Bracket or Formula Question</option>
-            <option value="Bug Report">Bug Report</option>
-            <option value="72-Language Translation Feedback">72-Language Translation Feedback</option>
-            <option value="General Inquiry">General Inquiry</option>
+            <option value="US Federal / State Bracket Update">US Federal / State Bracket Update</option>
+            <option value="UK PAYE / NIC Calculation Question">UK PAYE / NIC Calculation Question</option>
+            <option value="Canada / Australia Rate Note">Canada / Australia Rate Note</option>
+            <option value="Translation Improvement">Translation Improvement</option>
           </select>
         </div>
-        <div class="field">
-          <label for="cf-msg">Message</label>
-          <textarea id="cf-msg" required placeholder="Describe your feedback, browser, or paycheck scenario (never include SSNs or private pay stubs)..."></textarea>
+        <div class="satc-field"><label for="cf-msg">Calculation Details</label><textarea id="cf-msg" rows="4" required placeholder="Share country, gross salary test figure, filing status, and observed discrepancy..."></textarea></div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px">
+          <button type="submit" class="btn-primary">Submit Feedback Locally</button>
+          <button id="btn-copy-email" type="button" class="btn-secondary" onclick="navigator.clipboard&&navigator.clipboard.writeText('marathijosh143@gmail.com');this.textContent='Copied Email';">Copy marathijosh143@gmail.com</button>
         </div>
-        <div>
-          <button type="submit" class="btn-primary">Prepare Email Locally</button>
-        </div>
-        <div id="cf-status" hidden role="status"></div>
+        <div id="cf-status" class="form-status" style="margin-top:10px"></div>
       </form>
-
-      <div class="trust-strip" style="margin-top:20px">
-        <div class="trust-item">
-          <strong>Direct Support Email</strong>
-          <p><a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a></p>
-        </div>
-        <div class="trust-item">
-          <strong>Worldwide Support SLA</strong>
-          <p>Remote worldwide assistance within 24 to 48 hours</p>
-        </div>
-        <div class="trust-item">
-          <strong>Maintainer</strong>
-          <p><a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Akshay Pimple</a> &bull; <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a></p>
-        </div>
-      </div>
-    </section>
+    </div>
+  </div>
+</div>
   </main>
   <footer class="site-footer">
     <div class="container footer-inner">
