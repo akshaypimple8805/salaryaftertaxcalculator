@@ -9,5 +9,5 @@
 
 ## Architecture & Policies
 - Static HTML5, CSS3, and Vanilla JavaScript executing strictly in browser RAM.
-- Contact: marathijosh143@gmail.com
+- Contact: kpimple234+salary@gmail.com
 - Legal pages: /about/, /contact/, /privacy-policy/, /disclaimer/, /terms/

@@ -1214,11 +1214,11 @@
 
       var subject = encodeURIComponent('[SalaryAfterTaxCalculator] ' + topic + ' - ' + name);
       var body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\nTopic: ' + topic + '\n\n' + msg);
-      var mailtoHref = 'mailto:marathijosh143@gmail.com?subject=' + subject + '&body=' + body;
+      var mailtoHref = 'mailto:kpimple234+salary@gmail.com?subject=' + subject + '&body=' + body;
 
       if (statusEl) {
         statusEl.innerHTML = 'Message prepared locally with zero server logging. Click to send via your email client: <a href="' +
-          mailtoHref + '">Send Email to marathijosh143@gmail.com</a>';
+          mailtoHref + '">Send Email to kpimple234+salary@gmail.com</a>';
         statusEl.className = 'form-status form-success';
         statusEl.removeAttribute('hidden');
       }
